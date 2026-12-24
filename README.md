@@ -74,17 +74,17 @@ These lower bounds hold in every finite dimension for the two step sets above. W
 
 [MainTheorems.lean](VarianceBound/MainTheorems.lean) collects the main statements from both manuscripts with the model definitions they use and links each statement to its checked proof.
 
-| Manuscript | Result | Lean |
+| Manuscript | Result | Readable Lean statement |
 | :--- | :--- | :--- |
-| Variance lower bound | Theorem 2.1 | [`lc`](VarianceBound/Fluctuation/Frozen/Results/Lc.lean) |
-| | Lemma 2.2 | [`dens_var`](VarianceBound/Fluctuation/Frozen/Results/DensVar.lean) |
-| | Corollary 2.3 | [`lcvar`](VarianceBound/Fluctuation/Frozen/Results/LcVar.lean) |
-| Upper critical dimension | Theorem 2.1 | [`width_bound`](VarianceBound/GrowthRoughness/Frozen/Results/WidthBound.lean) |
-| | Corollary 2.2 | [`width_moments`](VarianceBound/GrowthRoughness/Frozen/Results/WidthMoments.lean) |
-| | Theorem 2.5 | [`growth_width_exists_unique`](VarianceBound/GrowthRoughness/Frozen/Results/GrowthWidthExistsUnique.lean), [`growth`](VarianceBound/GrowthRoughness/Frozen/Results/Growth.lean) |
-| | Theorem 2.6 | [`stationary_law`](VarianceBound/GrowthRoughness/Frozen/Results/StationaryLaw.lean), [`stationary_width`](VarianceBound/GrowthRoughness/Frozen/Results/StationaryWidth.lean), [`stationary_lower_bound`](VarianceBound/GrowthRoughness/Frozen/Results/StationaryLowerBound.lean) |
-| | Corollary 2.7 | [`exponents`](VarianceBound/GrowthRoughness/Frozen/Results/Exponents.lean) |
-| | Theorem 3.1 | [`density`](VarianceBound/GrowthRoughness/Frozen/Results/Density.lean) |
+| Variance lower bound | Theorem 2.1 | [`lc`](VarianceBound/MainTheorems.lean#L124) |
+| | Lemma 2.2 | [`dens_var`](VarianceBound/MainTheorems.lean#L139) |
+| | Corollary 2.3 | [`lcvar`](VarianceBound/MainTheorems.lean#L151) |
+| Upper critical dimension | Theorem 2.1 | [`width_bound`](VarianceBound/MainTheorems.lean#L346) |
+| | Corollary 2.2 | [`width_moments`](VarianceBound/MainTheorems.lean#L368) |
+| | Theorem 2.5 | [`growth_width_exists_unique`](VarianceBound/MainTheorems.lean#L376), [`growth`](VarianceBound/MainTheorems.lean#L384) |
+| | Theorem 2.6 | [`stationary_law`](VarianceBound/MainTheorems.lean#L399), [`stationary_width`](VarianceBound/MainTheorems.lean#L409), [`stationary_lower_bound`](VarianceBound/MainTheorems.lean#L421) |
+| | Corollary 2.7 | [`exponents`](VarianceBound/MainTheorems.lean#L437) |
+| | Theorem 3.1 | [`density`](VarianceBound/MainTheorems.lean#L338) |
 
 The results on the upper critical dimension are formalized for the step set $`\{0,e_1,\dots,e_D\}`$ only. The Lean statements use finite moments for the moment bound in Lemma 2.2 and the mean and root-mean-square bounds in Corollary 2.2.
 
