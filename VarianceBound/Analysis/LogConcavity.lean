@@ -2,7 +2,6 @@ module
 
 public import Mathlib.Analysis.Convex.Function
 public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
-public import Mathlib.Algebra.GroupWithZero.Indicator
 
 @[expose] public section
 

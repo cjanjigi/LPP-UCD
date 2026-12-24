@@ -1,10 +1,9 @@
 module
 
 public import VarianceBound.Fluctuation.Frozen.Setting.LevelVertex
+public import Mathlib.Basic.Real.Basic
 
 @[expose] public section
-
-open MeasureTheory ProbabilityTheory
 
 namespace VarianceBound.Fluctuation
 

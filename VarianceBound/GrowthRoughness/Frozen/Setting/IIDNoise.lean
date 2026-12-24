@@ -1,11 +1,8 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
-public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
-public import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Substrate
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
 public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
+public import Mathlib.Probability.Independence.Basic
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
 public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
+public import Mathlib.Probability.Independence.Basic
 
 @[expose] public section
 

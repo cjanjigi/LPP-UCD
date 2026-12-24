@@ -1,11 +1,8 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.LevelVertex
 public import VarianceBound.Fluctuation.Frozen.Setting.Reward
 
 @[expose] public section
-
-open MeasureTheory ProbabilityTheory
 
 namespace VarianceBound.Fluctuation
 

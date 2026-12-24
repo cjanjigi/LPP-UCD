@@ -2,6 +2,8 @@ module
 
 public import VarianceBound.Common.Lattice
 public import VarianceBound.Fluctuation.Frozen.Setting.IIDWeights
+public import Mathlib.Probability.HasLaw
+public import VarianceBound.Fluctuation.Frozen.Setting.F
 
 @[expose] public section
 

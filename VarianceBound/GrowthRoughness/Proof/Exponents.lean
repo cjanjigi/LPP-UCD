@@ -1,35 +1,14 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.GrowthRoughness.Frozen.Results.IsMomentConstant
-public import VarianceBound.GrowthRoughness.Frozen.Setting.AD
-public import VarianceBound.GrowthRoughness.Frozen.Setting.IIDNoise
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsDensityConstant
-public import VarianceBound.GrowthRoughness.Frozen.Setting.IsIndependentInitial
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesZero
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAt
-public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthLowerBound
-public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthProbabilityBound
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenteredProfile
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.DeterministicHeight
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.DeterministicWidthSq
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.ExpectedWidthSq
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsGrowthWidth
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsGrowthWidthFamily
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsStationary
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.LawAt
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.LowerGrowthExponent
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.LowerRoughnessExponent
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLaw
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileWidthSq
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.SaturationWidth
-public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
-public import VarianceBound.GrowthRoughness.Proofs.LogLowerLimit
-public import VarianceBound.GrowthRoughness.Proof.WidthMoments
-public import VarianceBound.GrowthRoughness.Proof.Growth
-public import VarianceBound.GrowthRoughness.Proof.StationaryLowerBound
+public import Mathlib.Probability.Moments.Variance
+import VarianceBound.GrowthRoughness.Proof.Growth
+import VarianceBound.GrowthRoughness.Proof.StationaryLowerBound
+import VarianceBound.GrowthRoughness.Proof.WidthMoments
+import VarianceBound.GrowthRoughness.Proofs.LogLowerLimit
 
 @[expose] public section
 

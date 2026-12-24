@@ -1,10 +1,12 @@
 module
 
-public import VarianceBound.Core.FailureAverageAux
-public import VarianceBound.Core.FirstHit
-public import VarianceBound.Core.Flux
-public import VarianceBound.Core.RegularScale
-public import VarianceBound.Core.TyingExcursion
+public import VarianceBound.Common.PlanDefs3
+public import VarianceBound.Core.NearTie
+import VarianceBound.Core.FailureAverageAux
+import VarianceBound.Core.FirstHit
+import VarianceBound.Core.Flux
+import VarianceBound.Core.RegularScale
+import VarianceBound.Core.TyingExcursion
 
 @[expose] public section
 

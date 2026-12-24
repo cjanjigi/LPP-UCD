@@ -1,11 +1,9 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
+public import Mathlib.Basic.Real.Basic
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 @[expose] public section
-
-open VarianceBound.Fluctuation MeasureTheory ProbabilityTheory Filter
-open scoped BigOperators ENNReal NNReal Topology
 
 namespace VarianceBound.GrowthRoughness
 

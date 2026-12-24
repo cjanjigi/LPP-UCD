@@ -71,10 +71,10 @@ flowchart TD
 | :--- | :--- | ---: | :--- |
 | **Theorem&nbsp;2.1** | Density bound for the passage time | 3 | ✓ Formalized<br>[`lc`](../../VarianceBound/Fluctuation/Frozen/Results/Lc.lean#L16) |
 | **Lemma&nbsp;2.2** | A bounded density forces a large variance | 4 | ✓ Formalized<br>[`dens_var`](../../VarianceBound/Fluctuation/Frozen/Results/DensVar.lean#L19)<br>The moment bound assumes that the moment of order $`q`$ is finite. |
-| **Corollary&nbsp;2.3** | Variance and concentration bounds | 4 | ✓ Formalized<br>[`lcvar`](../../VarianceBound/Fluctuation/Frozen/Results/LcVar.lean#L35) |
+| **Corollary&nbsp;2.3** | Variance and concentration bounds | 4 | ✓ Formalized<br>[`lcvar`](../../VarianceBound/Fluctuation/Frozen/Results/LcVar.lean#L25) |
 | **Remark&nbsp;2.4** | Consequence for the fluctuation exponent | 4 | Remark<br>The lower bound on the liminf is part of Corollary 2.3. |
 | **Lemma&nbsp;3.4** | Conditional density given the geodesic | 7 | [`conditional_cap`](../../VarianceBound/Core/ConditionalDensity.lean#L86) |
-| **Lemma&nbsp;3.7** | Reduction to powers of two | 8 | [`normalized_density`](../../VarianceBound/Proof/GeneralDensity.lean#L181) |
+| **Lemma&nbsp;3.7** | Reduction to powers of two | 8 | [`normalized_density`](../../VarianceBound/Proof/GeneralDensity.lean#L186) |
 | **Corollary&nbsp;6.1** | Layered graphs | 26 | ○ Not formalized |
 
 ## Translation rates
@@ -91,9 +91,9 @@ flowchart TD
 
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
-| **Lemma&nbsp;3.1** | Formula for the translation rate | 5 | [`rate_peak`](../../VarianceBound/Comparison/TranslationRate.lean#L218), [`overlap_bound`](../../VarianceBound/Comparison/Overlap.lean#L69) |
-| **Lemma&nbsp;3.2** | Comparison with the Hellinger integral | 6 | [`hellinger_rate`](../../VarianceBound/Comparison/Overlap.lean#L271) |
-| **Lemma&nbsp;3.3** | Translation rate through test functions | 6 | [`translation_dual`](../../VarianceBound/Comparison/SmoothTests.lean#L299) |
+| **Lemma&nbsp;3.1** | Formula for the translation rate | 5 | [`rate_peak`](../../VarianceBound/Comparison/TranslationRate.lean#L220), [`overlap_bound`](../../VarianceBound/Comparison/Overlap.lean#L72) |
+| **Lemma&nbsp;3.2** | Comparison with the Hellinger integral | 6 | [`hellinger_rate`](../../VarianceBound/Comparison/Overlap.lean#L274) |
+| **Lemma&nbsp;3.3** | Translation rate through test functions | 6 | [`translation_dual`](../../VarianceBound/Comparison/SmoothTests.lean#L306) |
 
 ## Excursions and the a priori bound
 
@@ -121,13 +121,13 @@ flowchart TD
 
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
-| **Proposition&nbsp;3.5** | A priori bound on translation rates | 7 | [`apriori_rates`](../../VarianceBound/Core/Apriori.lean#L185) |
-| **Lemma&nbsp;4.1** | Optimality through excursions | 9 | [`excursion_decomposition`](../../VarianceBound/Fluctuation/Model/ExcursionAux.lean#L255) |
-| **Lemma&nbsp;4.2** | Near-tie rates are finite and additive | 9 | [`gap_rate_exists`](../../VarianceBound/Core/NearTie.lean#L112), [`near_tie_union`](../../VarianceBound/Core/NearTie.lean#L236) |
-| **Lemma&nbsp;4.3** | Translation rates bound near ties | 10 | [`balanced_gap_flux`](../../VarianceBound/Core/Flux.lean#L172) |
-| **Lemma&nbsp;4.4** | A tail inequality for log-concave densities | 10 | [`survival_log_deriv`](../../VarianceBound/Core/Survival.lean#L121) |
-| **Lemma&nbsp;4.5** | Translation rate of a block of weights | 10 | [`short_block_rate`](../../VarianceBound/Core/ShortBlock.lean#L442) |
-| **Lemma&nbsp;4.6** | Estimate for one path segment | 11 | [`segment_second_moment`](../../VarianceBound/Core/SegmentTail.lean#L386) |
+| **Proposition&nbsp;3.5** | A priori bound on translation rates | 7 | [`apriori_rates`](../../VarianceBound/Core/Apriori.lean#L187) |
+| **Lemma&nbsp;4.1** | Optimality through excursions | 9 | [`excursion_decomposition`](../../VarianceBound/Fluctuation/Model/ExcursionAux.lean#L256) |
+| **Lemma&nbsp;4.2** | Near-tie rates are finite and additive | 9 | [`gap_rate_exists`](../../VarianceBound/Core/NearTie.lean#L117), [`near_tie_union`](../../VarianceBound/Core/NearTie.lean#L241) |
+| **Lemma&nbsp;4.3** | Translation rates bound near ties | 10 | [`balanced_gap_flux`](../../VarianceBound/Core/Flux.lean#L175) |
+| **Lemma&nbsp;4.4** | A tail inequality for log-concave densities | 10 | [`survival_log_deriv`](../../VarianceBound/Core/Survival.lean#L126) |
+| **Lemma&nbsp;4.5** | Translation rate of a block of weights | 10 | [`short_block_rate`](../../VarianceBound/Core/ShortBlock.lean#L448) |
+| **Lemma&nbsp;4.6** | Estimate for one path segment | 11 | [`segment_second_moment`](../../VarianceBound/Core/SegmentTail.lean#L389) |
 
 ## Balanced transfers
 
@@ -150,9 +150,9 @@ flowchart TD
 
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
-| **Lemma&nbsp;5.1** | Near equality gives a cheap balanced transfer | 12 | [`balance`](../../VarianceBound/Comparison/Balance.lean#L209) |
-| **Lemma&nbsp;5.2** | Loss of Hellinger distance under projection | 12 | [`affinity_loss`](../../VarianceBound/Comparison/AffinityLoss.lean#L578) |
-| **Lemma&nbsp;5.3** | The remaining fibers | 13 | [`fiber_rate_mean`](../../VarianceBound/Comparison/BalanceAux.lean#L152), [`fiber_rate_clip`](../../VarianceBound/Comparison/BalanceAux.lean#L249) |
+| **Lemma&nbsp;5.1** | Near equality gives a cheap balanced transfer | 12 | [`balance`](../../VarianceBound/Comparison/Balance.lean#L213) |
+| **Lemma&nbsp;5.2** | Loss of Hellinger distance under projection | 12 | [`affinity_loss`](../../VarianceBound/Comparison/AffinityLoss.lean#L580) |
+| **Lemma&nbsp;5.3** | The remaining fibers | 13 | [`fiber_rate_mean`](../../VarianceBound/Comparison/BalanceAux.lean#L155), [`fiber_rate_clip`](../../VarianceBound/Comparison/BalanceAux.lean#L252) |
 
 ## Changing the weight of one block
 
@@ -178,12 +178,12 @@ flowchart TD
 
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
-| **Lemma&nbsp;5.4** | Changing a block sum at fixed quantiles | 14 | [`lift_bounds`](../../VarianceBound/Core/Lift.lean#L86), [`quantile_chart`](../../VarianceBound/Core/QuantileChartLaw.lean#L519) |
-| **Lemma&nbsp;5.5** | A lattice inequality for partial sums | 15 | [`kernel_mtp_marginal`](../../VarianceBound/Core/LatticeMarginal.lean#L252) |
-| **Lemma&nbsp;5.6** | Monotone conditional laws | 15 | [`cdf_order`](../../VarianceBound/Core/QuantileChartAux.lean#L339) |
-| **Lemma&nbsp;5.7** | Long excursions and disjoint buffers | 16 | [`exterior_gap_lift`](../../VarianceBound/Core/Lift.lean#L206) |
-| **Lemma&nbsp;5.8** | The fiber density and the local mass | 17 | [`ratio_monotone`](../../VarianceBound/Core/FiberRatio.lean#L446), [`positive_pressure_peak`](../../VarianceBound/Core/PressureMassAux.lean#L470) |
-| **Lemma&nbsp;5.9** | A lower bound on the local derivative | 17 | [`pressure_mass_test`](../../VarianceBound/Core/PressureMass.lean#L578) |
+| **Lemma&nbsp;5.4** | Changing a block sum at fixed quantiles | 14 | [`lift_bounds`](../../VarianceBound/Core/Lift.lean#L88), [`quantile_chart`](../../VarianceBound/Core/QuantileChartLaw.lean#L524) |
+| **Lemma&nbsp;5.5** | A lattice inequality for partial sums | 15 | [`kernel_mtp_marginal`](../../VarianceBound/Core/LatticeMarginal.lean#L256) |
+| **Lemma&nbsp;5.6** | Monotone conditional laws | 15 | [`cdf_order`](../../VarianceBound/Core/QuantileChartAux.lean#L341) |
+| **Lemma&nbsp;5.7** | Long excursions and disjoint buffers | 16 | [`exterior_gap_lift`](../../VarianceBound/Core/Lift.lean#L208) |
+| **Lemma&nbsp;5.8** | The fiber density and the local mass | 17 | [`ratio_monotone`](../../VarianceBound/Core/FiberRatio.lean#L452), [`positive_pressure_peak`](../../VarianceBound/Core/PressureMassAux.lean#L477) |
+| **Lemma&nbsp;5.9** | A lower bound on the local derivative | 17 | [`pressure_mass_test`](../../VarianceBound/Core/PressureMass.lean#L583) |
 
 ## Transfer at one scale
 
@@ -225,12 +225,12 @@ flowchart TD
 
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
-| **Lemma&nbsp;5.10** | Consequences of a regular scale | 18 | [`regular_rates`](../../VarianceBound/Core/RegularScale.lean#L25), [`exceptional_flux`](../../VarianceBound/Core/RegularScale.lean#L118) |
-| **Lemma&nbsp;5.11** | What becomes an equality at the minimal block sum | 19 | [`lower_stop`](../../VarianceBound/Core/StopRateAux.lean#L436) |
-| **Lemma&nbsp;5.12** | A transfer rarely stops | 19 | [`stop_rate`](../../VarianceBound/Core/StopRate.lean#L442) |
-| **Lemma&nbsp;5.13** | The two local derivatives nearly agree | 20 | [`pressure_diff`](../../VarianceBound/Core/PressureDifference.lean#L491) |
-| **Lemma&nbsp;5.14** | A transfer nearly preserves the conditional law | 20 | [`small_transfer`](../../VarianceBound/Core/TransferLaw.lean#L164) |
-| **Proposition&nbsp;5.15** | A successful transfer at one scale | 21 | [`productive_pairs`](../../VarianceBound/Core/ProductivePair.lean#L560) |
+| **Lemma&nbsp;5.10** | Consequences of a regular scale | 18 | [`regular_rates`](../../VarianceBound/Core/RegularScale.lean#L29), [`exceptional_flux`](../../VarianceBound/Core/RegularScale.lean#L122) |
+| **Lemma&nbsp;5.11** | What becomes an equality at the minimal block sum | 19 | [`lower_stop`](../../VarianceBound/Core/StopRateAux.lean#L439) |
+| **Lemma&nbsp;5.12** | A transfer rarely stops | 19 | [`stop_rate`](../../VarianceBound/Core/StopRate.lean#L450) |
+| **Lemma&nbsp;5.13** | The two local derivatives nearly agree | 20 | [`pressure_diff`](../../VarianceBound/Core/PressureDifference.lean#L497) |
+| **Lemma&nbsp;5.14** | A transfer nearly preserves the conditional law | 20 | [`small_transfer`](../../VarianceBound/Core/TransferLaw.lean#L165) |
+| **Proposition&nbsp;5.15** | A successful transfer at one scale | 21 | [`productive_pairs`](../../VarianceBound/Core/ProductivePair.lean#L563) |
 
 ## Transfers at many scales
 
@@ -267,12 +267,12 @@ flowchart TD
 
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
-| **Lemma&nbsp;5.16** | Few irregular scales | 22 | [`good_scale_count`](../../VarianceBound/Core/GoodScales.lean#L329)<br>Proved inside `good_scale_count`. |
-| **Lemma&nbsp;5.17** | Many good scales | 22 | [`good_scale_count`](../../VarianceBound/Core/GoodScales.lean#L329) |
-| **Lemma&nbsp;5.18** | Minimal failing sets are rare | 23 | [`minimal_failure_count`](../../VarianceBound/Core/MinimalFailure.lean#L269) |
-| **Lemma&nbsp;5.19** | Location of the excursion that causes a failure | 23 | [`tying_excursion`](../../VarianceBound/Core/TyingExcursion.lean#L446) |
-| **Lemma&nbsp;5.20** | Probability of a failure at a fixed level | 24 | [`first_hit_bound`](../../VarianceBound/Core/FirstHit.lean#L593) |
-| **Lemma&nbsp;5.21** | Averaging over the level | 24 | [`minimal_set_probability`](../../VarianceBound/Core/FailureAverage.lean#L260) |
+| **Lemma&nbsp;5.16** | Few irregular scales | 22 | [`good_scale_count`](../../VarianceBound/Core/GoodScales.lean#L328)<br>Proved inside `good_scale_count`. |
+| **Lemma&nbsp;5.17** | Many good scales | 22 | [`good_scale_count`](../../VarianceBound/Core/GoodScales.lean#L328) |
+| **Lemma&nbsp;5.18** | Minimal failing sets are rare | 23 | [`minimal_failure_count`](../../VarianceBound/Core/MinimalFailure.lean#L267) |
+| **Lemma&nbsp;5.19** | Location of the excursion that causes a failure | 23 | [`tying_excursion`](../../VarianceBound/Core/TyingExcursion.lean#L452) |
+| **Lemma&nbsp;5.20** | Probability of a failure at a fixed level | 24 | [`first_hit_bound`](../../VarianceBound/Core/FirstHit.lean#L602) |
+| **Lemma&nbsp;5.21** | Averaging over the level | 24 | [`minimal_set_probability`](../../VarianceBound/Core/FailureAverage.lean#L262) |
 
 ## The compulsory vertex
 
@@ -307,6 +307,6 @@ flowchart TD
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
 | **Proposition&nbsp;3.6** | The exceptional geodesics are rare | 8 | [`polynomial_bad_mass`](../../VarianceBound/Core/ParameterChoices.lean#L232) |
-| **Lemma&nbsp;5.22** | Counting compulsory vertices | 25 | [`bad_path_mass`](../../VarianceBound/Core/BadPaths.lean#L169) |
-| **Lemma&nbsp;5.23** | A level with many simultaneous transfers | 25 | [`surviving_scales`](../../VarianceBound/Core/SurvivingScales.lean#L234) |
-| **Lemma&nbsp;5.24** | Using only half of each transfer | 25 | [`compulsory_mass_gain`](../../VarianceBound/Core/CompulsoryVertex.lean#L600) |
+| **Lemma&nbsp;5.22** | Counting compulsory vertices | 25 | [`bad_path_mass`](../../VarianceBound/Core/BadPaths.lean#L170) |
+| **Lemma&nbsp;5.23** | A level with many simultaneous transfers | 25 | [`surviving_scales`](../../VarianceBound/Core/SurvivingScales.lean#L235) |
+| **Lemma&nbsp;5.24** | Using only half of each transfer | 25 | [`compulsory_mass_gain`](../../VarianceBound/Core/CompulsoryVertex.lean#L607) |

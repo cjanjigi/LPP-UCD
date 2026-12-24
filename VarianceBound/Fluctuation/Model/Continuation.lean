@@ -1,7 +1,9 @@
 module
 
-public import VarianceBound.Fluctuation.Model.PathFacts
-public import Mathlib.Topology.Order.WithTop
+public import VarianceBound.Common.Lattice
+import VarianceBound.Fluctuation.Model.PathFacts
+import VarianceBound.Proofs.Setting.PathFinite
+import VarianceBound.Proofs.Setting.PathGeometry
 
 @[expose] public section
 

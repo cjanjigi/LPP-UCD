@@ -1,7 +1,10 @@
 module
 
-public import VarianceBound.Comparison.AffinityLoss
-public import VarianceBound.Comparison.Overlap
+public import VarianceBound.Comparison.AffinityLossAux
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+import Mathlib.RingTheory.Finiteness.Prod
+import VarianceBound.Comparison.Distances
+import VarianceBound.Comparison.Overlap
 
 @[expose] public section
 

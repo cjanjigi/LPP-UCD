@@ -1,6 +1,12 @@
 module
 
-public import VarianceBound.Analysis.MarginalFinite
+public import VarianceBound.Analysis.LogConcavity
+public import VarianceBound.Common.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.RingTheory.Finiteness.Prod
+import VarianceBound.Analysis.MarginalFinite
+import VarianceBound.Analysis.Prekopa
 
 @[expose] public section
 

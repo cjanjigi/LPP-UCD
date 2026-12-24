@@ -1,11 +1,10 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
 public import VarianceBound.Fluctuation.Frozen.Setting.Path
+public import Mathlib.Basic.Finite.Defs
+import Mathlib.Basic.Finite.Prod
 
 @[expose] public section
-
-open MeasureTheory ProbabilityTheory
 
 namespace VarianceBound.Fluctuation
 

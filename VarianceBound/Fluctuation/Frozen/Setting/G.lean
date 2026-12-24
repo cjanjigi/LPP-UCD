@@ -1,12 +1,10 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
 public import VarianceBound.Fluctuation.Frozen.Setting.PathsTo
 public import VarianceBound.Fluctuation.Frozen.Setting.PathWeight
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 @[expose] public section
-
-open MeasureTheory ProbabilityTheory
 
 namespace VarianceBound.Fluctuation
 

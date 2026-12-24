@@ -1,12 +1,9 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
 public import VarianceBound.Fluctuation.Frozen.Setting.Level
 public import VarianceBound.Fluctuation.Frozen.Setting.Path
 
 @[expose] public section
-
-open MeasureTheory ProbabilityTheory
 
 namespace VarianceBound.Fluctuation
 

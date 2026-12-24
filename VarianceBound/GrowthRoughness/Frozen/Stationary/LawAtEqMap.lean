@@ -1,11 +1,8 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IIDNoise
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsIndependentInitial
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Height
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.LawAt
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
 import VarianceBound.GrowthRoughness.Proofs.Stationary.LawAtEqMap

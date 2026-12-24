@@ -1,10 +1,16 @@
 module
 
 public import VarianceBound.Comparison.CellAdapters
-public import VarianceBound.Comparison.SmoothTests
-public import VarianceBound.Core.ShortBlockAux
-public import VarianceBound.Fluctuation.Model.Excursion
-public import Mathlib.Probability.Independence.Integration
+import Mathlib.Analysis.SpecialFunctions.Integrability.Basic
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Probability.Independence.Integration
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Comparison.SmoothTests
+import VarianceBound.Core.SegmentTailAux
+import VarianceBound.Core.ShortBlockAux
+import VarianceBound.Core.Survival
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

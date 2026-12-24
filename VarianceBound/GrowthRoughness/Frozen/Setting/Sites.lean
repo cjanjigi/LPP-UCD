@@ -1,18 +1,12 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
-public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
-public import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Substrate
+public import Mathlib.Data.PNat.Notation
+public import Mathlib.Data.ZMod.Defs
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory
-open scoped ENNReal NNReal
-
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The sites of Λ in dimension D ≥ 1 in `sec:results`. -/
 abbrev Sites (D : ℕ+) : Substrate → Type

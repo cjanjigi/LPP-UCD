@@ -41,8 +41,8 @@ flowchart TD
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
 | **Theorem&nbsp;3.1** | Density bound for one height | 6 | ◐ Formalized for $`A_+`$<br>[`density`](../../VarianceBound/GrowthRoughness/Frozen/Results/Density.lean#L19) |
-| **Lemma&nbsp;3.2** | Heights conditionally on the past | 7 | [`conditional_height_laws`](../../VarianceBound/GrowthRoughness/Proofs/ConditionalHeights.lean#L332) |
-| **Lemma&nbsp;3.3** | A bounded density forces a large second moment | 7 | [`bounded_density_bounds`](../../VarianceBound/GrowthRoughness/Proofs/DensityBounds.lean#L16), [`hasDensityBound_sub`](../../VarianceBound/GrowthRoughness/Proofs/DifferenceDensity.lean#L15) |
+| **Lemma&nbsp;3.2** | Heights conditionally on the past | 7 | [`conditional_height_laws`](../../VarianceBound/GrowthRoughness/Proofs/ConditionalHeights.lean#L336) |
+| **Lemma&nbsp;3.3** | A bounded density forces a large second moment | 7 | [`bounded_density_bounds`](../../VarianceBound/GrowthRoughness/Proofs/DensityBounds.lean#L17), [`hasDensityBound_sub`](../../VarianceBound/GrowthRoughness/Proofs/DifferenceDensity.lean#L15) |
 
 ## Width and height differences
 
@@ -70,11 +70,11 @@ flowchart TD
 
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
-| **Theorem&nbsp;2.1** | The width is rarely small | 4 | ◐ Formalized for $`A_+`$<br>[`width_bound`](../../VarianceBound/GrowthRoughness/Frozen/Results/WidthBound.lean#L25) |
+| **Theorem&nbsp;2.1** | The width is rarely small | 4 | ◐ Formalized for $`A_+`$<br>[`width_bound`](../../VarianceBound/GrowthRoughness/Frozen/Results/WidthBound.lean#L21) |
 | **Corollary&nbsp;2.2** | Typical size of the width | 4 | ◐ Formalized for $`A_+`$<br>[`width_moments`](../../VarianceBound/GrowthRoughness/Frozen/Results/WidthMoments.lean#L20)<br>The bounds on the mean and the root mean square assume that these are finite. |
 | **Corollary&nbsp;2.3** | An almost sure bound | 4 | ○ Not formalized |
 | **Proposition&nbsp;2.4** | Differences of heights | 4 | ○ Not formalized |
-| **Lemma&nbsp;4.1** | Sampling sites from a narrow interface | 8 | [`sample_far_close`](../../VarianceBound/GrowthRoughness/Proofs/SampleSites.lean#L267) |
+| **Lemma&nbsp;4.1** | Sampling sites from a narrow interface | 8 | [`sample_far_close`](../../VarianceBound/GrowthRoughness/Proofs/SampleSites.lean#L270) |
 
 ## The flat and the stationary interface
 
@@ -101,10 +101,10 @@ flowchart TD
 
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
-| **Theorem&nbsp;2.5** | Growth from a flat interface | 4 | ◐ Formalized for $`A_+`$<br>[`growth_width_exists_unique`](../../VarianceBound/GrowthRoughness/Frozen/Results/GrowthWidthExistsUnique.lean#L20), [`growth`](../../VarianceBound/GrowthRoughness/Frozen/Results/Growth.lean#L26) |
-| **Theorem&nbsp;2.6** | The stationary interface | 5 | ◐ Formalized for $`A_+`$<br>[`stationary_law`](../../VarianceBound/GrowthRoughness/Frozen/Results/StationaryLaw.lean#L23), [`stationary_width`](../../VarianceBound/GrowthRoughness/Frozen/Results/StationaryWidth.lean#L28), [`stationary_lower_bound`](../../VarianceBound/GrowthRoughness/Frozen/Results/StationaryLowerBound.lean#L26) |
-| **Lemma&nbsp;5.1** | An event that erases the initial profile | 9 | [`exists_reset_event`](../../VarianceBound/GrowthRoughness/Proofs/ResetEvent.lean#L151) |
-| **Lemma&nbsp;5.2** | Oscillation of the profile | 10 | [`deterministicWidth_le_noiseRange`](../../VarianceBound/GrowthRoughness/Proofs/SpanBound.lean#L121) |
+| **Theorem&nbsp;2.5** | Growth from a flat interface | 4 | ◐ Formalized for $`A_+`$<br>[`growth_width_exists_unique`](../../VarianceBound/GrowthRoughness/Frozen/Results/GrowthWidthExistsUnique.lean#L19), [`growth`](../../VarianceBound/GrowthRoughness/Frozen/Results/Growth.lean#L22) |
+| **Theorem&nbsp;2.6** | The stationary interface | 5 | ◐ Formalized for $`A_+`$<br>[`stationary_law`](../../VarianceBound/GrowthRoughness/Frozen/Results/StationaryLaw.lean#L20), [`stationary_width`](../../VarianceBound/GrowthRoughness/Frozen/Results/StationaryWidth.lean#L20), [`stationary_lower_bound`](../../VarianceBound/GrowthRoughness/Frozen/Results/StationaryLowerBound.lean#L20) |
+| **Lemma&nbsp;5.1** | An event that erases the initial profile | 9 | [`exists_reset_event`](../../VarianceBound/GrowthRoughness/Proofs/ResetEvent.lean#L154) |
+| **Lemma&nbsp;5.2** | Oscillation of the profile | 10 | [`deterministicWidth_le_noiseRange`](../../VarianceBound/GrowthRoughness/Proofs/SpanBound.lean#L124) |
 
 ## The upper critical dimension
 
@@ -133,7 +133,7 @@ flowchart TD
 
 | Result | | Page | Lean |
 | :--- | :--- | ---: | :--- |
-| **Corollary&nbsp;2.7** | Bounds on the exponents | 5 | ◐ Formalized for $`A_+`$<br>[`exponents`](../../VarianceBound/GrowthRoughness/Frozen/Results/Exponents.lean#L29) |
+| **Corollary&nbsp;2.7** | Bounds on the exponents | 5 | ◐ Formalized for $`A_+`$<br>[`exponents`](../../VarianceBound/GrowthRoughness/Frozen/Results/Exponents.lean#L21) |
 | **Assumption&nbsp;2.8** | KPZ universality | 5 | Assumption<br>This is a conjecture. Corollary 2.9 takes it as a hypothesis. |
 | **Corollary&nbsp;2.9** | The KPZ class, assuming universality | 6 | ○ Not formalized |
 | **Remark&nbsp;2.10** | The two restrictions in the assumption | 6 | Remark |

@@ -1,8 +1,11 @@
 module
 
-public import VarianceBound.Analysis.DensityEnvelope
-public import Mathlib.MeasureTheory.Integral.Pi
-public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+public import VarianceBound.Analysis.LogConcavity
+public import VarianceBound.Common.Basic
+import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+import Mathlib.MeasureTheory.Integral.Pi
+import Mathlib.RingTheory.Finiteness.Prod
+import VarianceBound.Analysis.DensityEnvelope
 
 @[expose] public section
 

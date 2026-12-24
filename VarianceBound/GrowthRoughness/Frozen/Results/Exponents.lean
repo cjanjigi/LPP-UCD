@@ -1,14 +1,6 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsDensityConstant
-public import VarianceBound.GrowthRoughness.Frozen.Setting.AD
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenteredProfile
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileWidthSq
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsStationary
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.SaturationWidth
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsGrowthWidthFamily
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.LowerGrowthExponent
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.LowerRoughnessExponent
 import VarianceBound.GrowthRoughness.Proof.Exponents

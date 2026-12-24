@@ -1,11 +1,19 @@
 module
 
-public import VarianceBound.Core.StopRateAux
-public import VarianceBound.Core.DyadicGeometry
-public import VarianceBound.Core.NearTie
-public import VarianceBound.Core.QuantileChartLaw
-public import VarianceBound.Core.RegularScale
-public import VarianceBound.Core.StoppedTransportAux
+public import VarianceBound.Common.PlanDefs2
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Core.AffineStrips
+import VarianceBound.Core.DyadicGeometryAux
+import VarianceBound.Core.Lift
+import VarianceBound.Core.PressureAux
+import VarianceBound.Core.QuantileChartLaw
+import VarianceBound.Core.RegularScale
+import VarianceBound.Core.StopRateAux
+import VarianceBound.Core.StoppedTransportAux
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

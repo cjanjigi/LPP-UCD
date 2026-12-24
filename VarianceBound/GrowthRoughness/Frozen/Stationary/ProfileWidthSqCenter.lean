@@ -1,20 +1,15 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Width
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileWidthSq
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
 import VarianceBound.GrowthRoughness.Proofs.Stationary.ProfileWidthSqCenter
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter
+open Filter
 open scoped ENNReal Topology
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The squared width in `thm:stat(b)` equals the squared width of the original profile
 in `width`, since centering leaves every deviation from the spatial mean unchanged. -/

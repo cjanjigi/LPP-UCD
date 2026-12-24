@@ -1,14 +1,9 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
-public import VarianceBound.Fluctuation.Frozen.Setting.PathsTo
-public import VarianceBound.Fluctuation.Frozen.Setting.PathWeight
 public import VarianceBound.Fluctuation.Frozen.Setting.G
 import VarianceBound.Proofs.Setting.GIsGreatest
 
 @[expose] public section
-
-open MeasureTheory ProbabilityTheory
 
 namespace VarianceBound.Fluctuation
 

@@ -1,6 +1,7 @@
 module
 
-public import Mathlib
+public import Mathlib.MeasureTheory.Function.EssSup
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 @[expose] public section
 

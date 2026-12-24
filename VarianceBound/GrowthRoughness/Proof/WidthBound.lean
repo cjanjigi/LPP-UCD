@@ -4,8 +4,10 @@ public import VarianceBound.GrowthRoughness.Frozen.Setting.IsDensityConstant
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsIndependentInitial
 public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAt
 public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthProbabilityBound
-public import VarianceBound.GrowthRoughness.Proofs.WidthDepth
-public import VarianceBound.GrowthRoughness.Proofs.WidthWindowBound
+import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
+import VarianceBound.GrowthRoughness.Proofs.WidthDepth
+import VarianceBound.GrowthRoughness.Proofs.WidthWindowBound
+import Mathlib.Basic.NNReal.Star
 
 @[expose] public section
 

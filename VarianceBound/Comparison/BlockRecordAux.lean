@@ -1,7 +1,10 @@
 module
 
-public import VarianceBound.Analysis.AffineMarginal
-public import VarianceBound.Comparison.Distances
+public import VarianceBound.Common.Basic
+import Mathlib.Algebra.Order.Archimedean.Real.Hom
+import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
+import VarianceBound.Analysis.AffineMarginal
+import VarianceBound.Comparison.Distances
 
 @[expose] public section
 

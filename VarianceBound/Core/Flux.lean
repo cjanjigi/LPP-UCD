@@ -1,8 +1,11 @@
 module
 
 public import VarianceBound.Comparison.CellAdapters
-public import VarianceBound.Comparison.Overlap
 public import VarianceBound.Core.NearTie
+import VarianceBound.Comparison.Distances
+import VarianceBound.Comparison.Overlap
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

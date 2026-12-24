@@ -1,6 +1,12 @@
 module
 
-public import VarianceBound.Proof.VarianceBounds
+public import VarianceBound.Common.Final
+public import VarianceBound.Fluctuation.Frozen.Results.DensityBound
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.Topology.Separation.CompletelyRegular
+import VarianceBound.Proof.VarianceBounds
+import VarianceBound.Proofs.Results.GzMeasurableMemLp
+import VarianceBound.Proofs.Setting.FPointRewardEqGz
 
 @[expose] public section
 

@@ -1,10 +1,8 @@
 module
 
-public import Mathlib
+public import Mathlib.Data.Nat.Notation
 
 @[expose] public section
-
-open MeasureTheory ProbabilityTheory
 
 namespace VarianceBound.Fluctuation
 

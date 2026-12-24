@@ -1,8 +1,9 @@
 module
 
-public import VarianceBound.GrowthRoughness.Proofs.ProbabilityTV
-public import Mathlib.MeasureTheory.Measure.AddContent
-public import Mathlib.MeasureTheory.Measure.Continuity
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
+import Mathlib.MeasureTheory.Measure.AddContent
+import VarianceBound.GrowthRoughness.Proofs.ProbabilityTV
 
 @[expose] public section
 

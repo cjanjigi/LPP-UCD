@@ -1,16 +1,13 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.Fluctuation.Frozen.Setting.IIDWeights
-public import VarianceBound.Fluctuation.Frozen.Setting.Reward
 public import VarianceBound.Fluctuation.Frozen.Setting.F
-public import VarianceBound.Fluctuation.Frozen.Setting.Path
-public import VarianceBound.Fluctuation.Frozen.Setting.PathEndpoint
-public import VarianceBound.Fluctuation.Frozen.Setting.PathWeight
-public import VarianceBound.Proofs.Setting.PathFinite
-public import VarianceBound.Proofs.Setting.FIsGreatest
-public import VarianceBound.Proofs.Results.DensityGeometry
+import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.Topology.Separation.CompletelyRegular
+import VarianceBound.Proofs.Results.DensityGeometry
+import VarianceBound.Proofs.Setting.FIsGreatest
+import VarianceBound.Proofs.Setting.PathFinite
 
 @[expose] public section
 

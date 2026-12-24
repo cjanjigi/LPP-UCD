@@ -2,7 +2,7 @@ module
 
 public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.Fluctuation.Frozen.Results.DensityNorm
-public import VarianceBound.Proofs.Results.DensityGeometry
+import VarianceBound.Proofs.Results.DensityGeometry
 
 @[expose] public section
 

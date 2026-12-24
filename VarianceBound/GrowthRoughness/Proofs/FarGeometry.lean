@@ -1,6 +1,10 @@
 module
 
 public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
+public import Mathlib.Order.CompletePartialOrder
+public import Mathlib.SetTheory.Cardinal.Finite
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Data.Int.Interval
 
 @[expose] public section
 

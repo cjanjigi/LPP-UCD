@@ -1,10 +1,14 @@
 module
 
 public import VarianceBound.Core.Apriori
-public import VarianceBound.Core.ConditionalDensity
 public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
 
 import VarianceBound.Core.ParameterChoices
+public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Core.ConditionalDensity
+import VarianceBound.Proofs.Setting.PathFinite
 
 @[expose] public section
 

@@ -1,10 +1,9 @@
 module
 
 public import Mathlib.Data.Fintype.Powerset
-public import Mathlib.Order.Bounds.Basic
-public import Mathlib.Order.Interval.Finset.Fin
 
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Order.Interval.Finset.Fin
 
 @[expose] public section
 

@@ -1,10 +1,10 @@
 module
 
 public import VarianceBound.Common.PlanDefs3
-public import VarianceBound.Comparison.Balance
 
 import VarianceBound.Core.BadPaths
 import VarianceBound.Core.ProductivePair
+import VarianceBound.Comparison.Balance
 
 @[expose] public section
 

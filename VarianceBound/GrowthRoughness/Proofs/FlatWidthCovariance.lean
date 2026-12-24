@@ -1,11 +1,12 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesZero
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.ExpectedWidthSq
-public import VarianceBound.GrowthRoughness.Proofs.WidthPairs
-public import VarianceBound.GrowthRoughness.Proofs.FlatHeightLaw
-public import VarianceBound.GrowthRoughness.Proofs.HeightMoments
-public import VarianceBound.GrowthRoughness.Proofs.FlatLocality
+public import Mathlib.Probability.IdentDistrib
+import VarianceBound.GrowthRoughness.Proofs.FlatHeightLaw
+import VarianceBound.GrowthRoughness.Proofs.FlatLocality
+import VarianceBound.GrowthRoughness.Proofs.HeightMoments
+import VarianceBound.GrowthRoughness.Proofs.WidthPairs
+import Mathlib.Tactic.Positivity.Finset
 
 @[expose] public section
 

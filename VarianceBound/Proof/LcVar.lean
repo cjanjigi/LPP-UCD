@@ -1,12 +1,13 @@
 module
 
-public import VarianceBound.Proof.VarianceBounds
-public import VarianceBound.Proof.VarianceLimits
 public import VarianceBound.Fluctuation.Frozen.Results.BoundConstPos
 public import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
 public import VarianceBound.Fluctuation.Frozen.Results.FMeasurableMemLp
 public import VarianceBound.Fluctuation.Frozen.Results.GzMeasurableMemLp
 public import VarianceBound.Fluctuation.Frozen.Results.VarianceGzPos
+public import VarianceBound.Common.Final
+import VarianceBound.Proof.VarianceBounds
+import VarianceBound.Proof.VarianceLimits
 
 @[expose] public section
 

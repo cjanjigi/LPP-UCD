@@ -1,9 +1,18 @@
 module
 
-public import VarianceBound.Core.PressureAux
-public import Mathlib.Analysis.Convex.Continuous
-public import Mathlib.Analysis.Calculus.ContDiff.RCLike
-public import VarianceBound.Fluctuation.Model.StrictCells
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+public import VarianceBound.Core.LocalKernel
+import Mathlib.Analysis.Convex.Continuous
+import Mathlib.Analysis.Convex.Deriv
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.MeasureTheory.Order.Group.Lattice
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Core.PressureAux
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
+import VarianceBound.Fluctuation.Model.StrictCells
 
 @[expose] public section
 

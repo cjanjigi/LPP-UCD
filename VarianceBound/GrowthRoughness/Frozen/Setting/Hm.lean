@@ -1,24 +1,14 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
-public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
-public import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Substrate
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesAdd
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesZero
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Aplus
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Paths
-public import VarianceBound.GrowthRoughness.Frozen.Setting.PathsFinite
+public import Mathlib.Basic.Real.Basic
+import Mathlib.Algebra.BigOperators.Group.Finset.Defs
+import Mathlib.Data.Finset.Lattice.Fold
+import VarianceBound.GrowthRoughness.Frozen.Setting.PathsFinite
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory
-open scoped ENNReal NNReal
-
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The passage height H_m^g(x) in `Hm`, with only j < m scored and g at the endpoint. -/
 @[no_expose] noncomputable def Hm {Ω : Type*} {D : ℕ+} {S : Substrate}

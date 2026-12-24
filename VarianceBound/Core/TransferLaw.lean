@@ -1,10 +1,11 @@
 module
 
-public import VarianceBound.Core.PressureDifference
-public import VarianceBound.Core.RegularScale
-public import VarianceBound.Core.StopRate
-public import VarianceBound.Core.StoppedTransport
-public import VarianceBound.Core.TransferLawAux
+public import VarianceBound.Common.PlanDefs3
+import VarianceBound.Core.PressureDifference
+import VarianceBound.Core.RegularScale
+import VarianceBound.Core.StopRate
+import VarianceBound.Core.StoppedTransport
+import VarianceBound.Core.TransferLawAux
 
 @[expose] public section
 

@@ -1,23 +1,17 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IIDNoise
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsIndependentInitial
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Height
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.LawAt
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Update
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Substrate
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesAdd
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesZero
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.LayerLaw
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.TransitionKernel
-public import VarianceBound.GrowthRoughness.Proofs.Setting.HeightMeasurable
-public import VarianceBound.GrowthRoughness.Proofs.Stationary.CenteredUpdateMeasurable
-public import VarianceBound.GrowthRoughness.Proofs.Stationary.CenteredUpdateEq
-public import VarianceBound.GrowthRoughness.Proofs.Stationary.TransitionKernelApply
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.GrowthRoughness.Proofs.Setting.HeightMeasurable
+import VarianceBound.GrowthRoughness.Proofs.Stationary.CenterProfileRegularity
+import VarianceBound.GrowthRoughness.Proofs.Stationary.CenteredUpdateEq
+import VarianceBound.GrowthRoughness.Proofs.Stationary.CenteredUpdateMeasurable
+import VarianceBound.GrowthRoughness.Proofs.Stationary.TransitionKernelApply
 
 @[expose] public section
 

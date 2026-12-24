@@ -1,8 +1,14 @@
 module
 
-public import VarianceBound.Fluctuation.Model.PathFacts
-public import VarianceBound.Fluctuation.Model.ProductLaw
 public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
+public import VarianceBound.Fluctuation.Frozen.Setting.F
+public import VarianceBound.Fluctuation.Frozen.Setting.IIDWeights
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Fluctuation.Model.PathFacts
+import VarianceBound.Fluctuation.Model.ProductLaw
+import VarianceBound.Proofs.Setting.PathFinite
+import VarianceBound.Proofs.Setting.PathGeometry
 
 @[expose] public section
 

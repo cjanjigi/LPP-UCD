@@ -2,11 +2,15 @@ module
 
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsDensityConstant
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsIndependentInitial
-public import VarianceBound.GrowthRoughness.Frozen.Setting.HeightMeasurable
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
 public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
-public import VarianceBound.GrowthRoughness.Proofs.HeightWindow
 import all VarianceBound.GrowthRoughness.Frozen.Setting.Hm
+public import VarianceBound.GrowthRoughness.Frozen.Setting.Height
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Probability.Independence.InfinitePi
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.GrowthRoughness.Frozen.Setting.HeightMeasurable
+import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
+import VarianceBound.GrowthRoughness.Proofs.HeightWindow
 
 @[expose] public section
 

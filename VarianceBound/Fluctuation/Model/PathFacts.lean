@@ -1,6 +1,7 @@
 module
 
 public import VarianceBound.Common.Lattice
+import VarianceBound.Proofs.Setting.PathGeometry
 
 @[expose] public section
 

@@ -1,6 +1,6 @@
 module
 
-public import Mathlib
+public import Mathlib.MeasureTheory.Function.L1Space.Integrable
 
 @[expose] public section
 

@@ -1,12 +1,10 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.Fluctuation.Frozen.Setting.IIDWeights
 public import VarianceBound.Fluctuation.Frozen.Setting.LevelVertex
 public import VarianceBound.Fluctuation.Frozen.Setting.Gz
-public import VarianceBound.Proofs.Setting.FPointRewardEqGz
-public import VarianceBound.Proofs.Results.FMeasurableMemLp
+import VarianceBound.Proofs.Results.FMeasurableMemLp
+import VarianceBound.Proofs.Setting.FPointRewardEqGz
 
 @[expose] public section
 

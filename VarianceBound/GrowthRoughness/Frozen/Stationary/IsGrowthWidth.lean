@@ -1,8 +1,5 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesZero
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.ExpectedWidthSq
 
 @[expose] public section

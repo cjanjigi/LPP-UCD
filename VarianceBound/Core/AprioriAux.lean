@@ -1,8 +1,7 @@
 module
 
 public import VarianceBound.Common.PlanDefs
-public import VarianceBound.Core.SegmentTail
-public import Mathlib.Probability.ConditionalProbability
+public import VarianceBound.Core.SegmentTailAux
 
 @[expose] public section
 

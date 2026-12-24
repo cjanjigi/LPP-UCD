@@ -1,6 +1,8 @@
 module
 
-public import Mathlib
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

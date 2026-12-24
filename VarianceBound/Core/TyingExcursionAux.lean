@@ -1,8 +1,10 @@
 module
 
-public import VarianceBound.Common.PlanDefs3
-public import VarianceBound.Core.Lift
-public import Mathlib.Topology.Instances.Real.Lemmas
+public import VarianceBound.Common.PlanDefs2
+public import VarianceBound.Core.DyadicGeometry
+import VarianceBound.Core.DyadicGeometryAux
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

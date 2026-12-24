@@ -1,8 +1,10 @@
 module
 
 public import VarianceBound.Core.AprioriAux
-public import VarianceBound.Core.ShortBlock
-public import Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen
+public import VarianceBound.Comparison.CellAdapters
+import Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen
+import VarianceBound.Core.SegmentTail
+import VarianceBound.Core.ShortBlock
 
 @[expose] public section
 

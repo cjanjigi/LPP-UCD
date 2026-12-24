@@ -1,7 +1,9 @@
 module
 
 public import VarianceBound.Common.PlanDefsAux
-public import VarianceBound.Core.LocalKernelAux
+import Mathlib.Algebra.Order.Star.Int
+import VarianceBound.Core.LocalKernelAux
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

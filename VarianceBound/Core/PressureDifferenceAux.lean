@@ -1,9 +1,11 @@
 module
 
 public import VarianceBound.Common.PlanDefs2
-public import VarianceBound.Core.DyadicGeometry
-public import VarianceBound.Core.Lift
-public import VarianceBound.Core.PressureAux
+import VarianceBound.Core.DyadicGeometry
+import VarianceBound.Core.Lift
+import VarianceBound.Core.PressureAux
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

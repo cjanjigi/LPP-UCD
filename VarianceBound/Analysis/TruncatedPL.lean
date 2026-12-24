@@ -1,7 +1,9 @@
 module
 
-public import VarianceBound.Analysis.LineVolume
-public import VarianceBound.Analysis.NormalizedLevels
+public import VarianceBound.Common.Basic
+import VarianceBound.Analysis.LineVolume
+import VarianceBound.Analysis.LogConcavity
+import VarianceBound.Analysis.NormalizedLevels
 
 @[expose] public section
 

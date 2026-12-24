@@ -1,7 +1,9 @@
 module
 
-public import VarianceBound.Common.PlanDefs3
-public import Mathlib.MeasureTheory.VectorMeasure.Variation.Basic
+public import Mathlib.MeasureTheory.VectorMeasure.Variation.Defs
+public import VarianceBound.Common.PlanDefs2
+import Mathlib.MeasureTheory.Integral.Bochner.Set
+import Mathlib.MeasureTheory.VectorMeasure.Variation.Basic
 
 @[expose] public section
 

@@ -1,7 +1,14 @@
 module
 
 public import VarianceBound.Core.LocalKernelAux
-public import VarianceBound.Analysis.AffineMarginal
+import Mathlib.MeasureTheory.Integral.Pi
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Analysis.AffineMarginal
+import VarianceBound.Analysis.MarginalSupport
+import VarianceBound.Analysis.Prekopa
+import VarianceBound.Fluctuation.Model.Excursion
 
 @[expose] public section
 

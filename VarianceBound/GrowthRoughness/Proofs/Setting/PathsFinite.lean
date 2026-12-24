@@ -1,19 +1,11 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Substrate
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesAdd
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Aplus
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Paths
+import Mathlib.Basic.Finite.Prod
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory
-open scoped ENNReal NNReal
-
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The path maximum in `Hm` is over finitely many length-m paths. -/
 theorem paths_finite_provider {D : ℕ+} {S : Substrate} {m : ℕ+} {x : Sites D S} :

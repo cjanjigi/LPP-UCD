@@ -1,18 +1,13 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
-public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
-public import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Substrate
+public import Mathlib.Data.PNat.Notation
+public import Mathlib.Data.Subtype
+public import Mathlib.Tactic.ToAdditive
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory
-open scoped ENNReal NNReal
-
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The admissible substrates for a positive m-step density bound in `thm:density`. -/
 def DensityWindow (S : Substrate) (m : ℕ+) : Prop :=

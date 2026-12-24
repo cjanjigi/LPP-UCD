@@ -1,7 +1,6 @@
 module
 
 public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
-public import VarianceBound.Fluctuation.Frozen.Results.DensityNorm
 
 @[expose] public section
 

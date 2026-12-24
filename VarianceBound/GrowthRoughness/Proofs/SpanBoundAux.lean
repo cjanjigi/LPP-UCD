@@ -1,7 +1,8 @@
 module
 
-public import Mathlib
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Width
+import Mathlib.Algebra.Order.Star.Basic
+import Mathlib.Basic.Real.Star
 
 @[expose] public section
 

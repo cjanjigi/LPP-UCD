@@ -1,7 +1,7 @@
 module
 
-public import VarianceBound.Fluctuation.Model.ExcursionAux
-public import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
+public import VarianceBound.Common.Lattice
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

@@ -2,7 +2,7 @@ module
 
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsGrowthWidth
 public import Mathlib.Probability.Moments.Variance
-public import VarianceBound.GrowthRoughness.Proofs.FlatWidthLimit
+import VarianceBound.GrowthRoughness.Proofs.FlatWidthLimit
 
 @[expose] public section
 

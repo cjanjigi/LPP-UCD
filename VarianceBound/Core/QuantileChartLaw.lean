@@ -1,6 +1,11 @@
 module
 
-public import VarianceBound.Core.QuantileChartLawAux
+public import VarianceBound.Common.PlanDefsAux
+import Mathlib.MeasureTheory.Integral.Pi
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Analysis.AffineMarginal
+import VarianceBound.Core.QuantileChartLawAux
 
 @[expose] public section
 

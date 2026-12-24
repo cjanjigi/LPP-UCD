@@ -1,6 +1,8 @@
 module
 
 public import VarianceBound.Core.QuantileChartAux
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.Probability.CDF
 
 @[expose] public section
 

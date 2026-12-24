@@ -1,9 +1,11 @@
 module
 
 public import VarianceBound.Common.Local
-public import VarianceBound.Fluctuation.Model.Excursion
-public import VarianceBound.Analysis.MarginalSupport
-public import VarianceBound.Analysis.Prekopa
+public import Mathlib.MeasureTheory.Integral.Marginal
+public import VarianceBound.Analysis.LogConcavity
+import Mathlib.MeasureTheory.Measure.Haar.Unique
+import VarianceBound.Analysis.MarginalSupport
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

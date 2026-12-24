@@ -1,9 +1,11 @@
 module
 
 public import VarianceBound.Common.Final
-public import VarianceBound.Analysis.DensityEnvelope
-public import VarianceBound.Proofs.Results.HasDensityBoundIffExists
-public import VarianceBound.Proofs.Setting.FIsGreatest
+public import VarianceBound.Fluctuation.Frozen.Results.DensityBound
+import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+import VarianceBound.Analysis.DensityEnvelope
+import VarianceBound.Proofs.Results.HasDensityBoundIffExists
+import VarianceBound.Proofs.Setting.FIsGreatest
 
 @[expose] public section
 

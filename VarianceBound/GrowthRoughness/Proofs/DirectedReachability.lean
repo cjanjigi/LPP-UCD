@@ -2,6 +2,9 @@ module
 
 public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Paths
+public import Mathlib.Data.ZMod.Basic
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.BigOperators.Pi
 
 @[expose] public section
 

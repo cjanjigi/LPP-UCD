@@ -4,7 +4,7 @@ public import VarianceBound.Fluctuation.Frozen.Results.BallMass
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter Set
+open MeasureTheory Filter Set
 open scoped ENNReal NNReal Topology
 
 namespace VarianceBound.Fluctuation

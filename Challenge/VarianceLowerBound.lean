@@ -1,6 +1,7 @@
 module
 
-public import Mathlib
+public import Mathlib.Probability.Density
+public import Mathlib.Probability.Moments.Variance
 
 @[expose] public section
 

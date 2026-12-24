@@ -2,6 +2,7 @@ module
 
 public import VarianceBound.Common.PlanDefsAux
 public import VarianceBound.Core.LocalKernel
+public import VarianceBound.Common.PlanDefs
 
 @[expose] public section
 

@@ -1,9 +1,9 @@
 module
 
-public import VarianceBound.Analysis.AffineMarginal
-public import VarianceBound.Analysis.FiberPeaks
 public import VarianceBound.Comparison.CellAdapters
 public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
+import VarianceBound.Analysis.AffineMarginal
+import VarianceBound.Analysis.FiberPeaks
 
 @[expose] public section
 

@@ -2,17 +2,16 @@ module
 
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileSetoid
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenteredProfile
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfileEqIff
 import VarianceBound.GrowthRoughness.Proofs.Stationary.CenterProfileRegularity
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfileEqIff
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter
+open MeasureTheory Filter
 open scoped ENNReal Topology
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The quotient topology on the profile space of `thm:stat` agrees with the subspace
 topology on its representatives vanishing at 0. -/

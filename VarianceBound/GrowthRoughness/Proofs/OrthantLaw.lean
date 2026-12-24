@@ -4,9 +4,13 @@ public import VarianceBound.GrowthRoughness.Frozen.Setting.Hm
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IIDNoise
 public import VarianceBound.GrowthRoughness.Frozen.Setting.DensityWindow
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseMarginal
-public import VarianceBound.Fluctuation.Frozen.Setting.PathFinite
-public import VarianceBound.Fluctuation.Model.ProductLaw
 import all VarianceBound.GrowthRoughness.Frozen.Setting.Hm
+public import Mathlib.Probability.IdentDistrib
+public import Mathlib.Probability.ProductMeasure
+public import VarianceBound.Fluctuation.Frozen.Setting.F
+import Mathlib.Probability.Independence.InfinitePi
+import VarianceBound.Fluctuation.Frozen.Setting.PathFinite
+import VarianceBound.Fluctuation.Model.ProductLaw
 
 @[expose] public section
 

@@ -1,8 +1,12 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Update
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.LayerLaw
+public import Mathlib.Probability.Kernel.Defs
+public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenteredProfile
+import Mathlib.Probability.Kernel.Composition.Prod
+import VarianceBound.GrowthRoughness.Frozen.Setting.Update
+import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
+import VarianceBound.GrowthRoughness.Frozen.Stationary.LayerLaw
 
 @[expose] public section
 

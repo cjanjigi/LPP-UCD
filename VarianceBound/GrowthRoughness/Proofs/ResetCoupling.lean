@@ -1,15 +1,19 @@
 module
 
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
-public import VarianceBound.GrowthRoughness.Frozen.Setting.HeightMeasurable
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenteredUpdateEq
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfileEqIff
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.DeterministicHeight
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.LawAtEqMap
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
 public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
-public import VarianceBound.GrowthRoughness.Proofs.ResetEvent
-public import VarianceBound.GrowthRoughness.Proofs.Stationary.CenterProfileRegularity
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.LawAt
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLaw
+import Mathlib.Probability.Independence.InfinitePi
+import VarianceBound.GrowthRoughness.Frozen.Setting.HeightMeasurable
+import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfileEqIff
+import VarianceBound.GrowthRoughness.Frozen.Stationary.CenteredUpdateEq
+import VarianceBound.GrowthRoughness.Frozen.Stationary.LawAtEqMap
+import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
+import VarianceBound.GrowthRoughness.Proofs.ResetEvent
+import VarianceBound.GrowthRoughness.Proofs.Stationary.CenterProfileRegularity
 
 @[expose] public section
 

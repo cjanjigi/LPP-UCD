@@ -1,25 +1,15 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
-public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
-public import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Height
-public import VarianceBound.GrowthRoughness.Frozen.Setting.MeanHeight
-public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthSq
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Width
 public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAt
 import VarianceBound.GrowthRoughness.Proofs.Setting.WidthAtMeasurable
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory
+open MeasureTheory
 open scoped ENNReal NNReal
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The random width W̃_L(t) from `width` and `rec` is measurable under the standing
 measurability assumptions on noise and initial profiles. -/

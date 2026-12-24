@@ -1,8 +1,13 @@
 module
 
-public import VarianceBound.Core.NearTieAux
-public import VarianceBound.Core.AffineStrips
-public import VarianceBound.Fluctuation.Model.StrictCells
+public import VarianceBound.Common.Lattice
+public import VarianceBound.Comparison.TranslationRate
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import VarianceBound.Core.AffineStrips
+import VarianceBound.Core.NearTieAux
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
+import VarianceBound.Fluctuation.Model.StrictCells
 
 @[expose] public section
 

@@ -1,12 +1,13 @@
 module
 
-public import Mathlib
 public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthSq
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
+import Mathlib.Data.Fintype.BigOperators
 
 @[expose] public section
 
-open VarianceBound.Fluctuation MeasureTheory ProbabilityTheory Filter
-open scoped BigOperators ENNReal NNReal Topology
+open scoped BigOperators
 
 namespace VarianceBound.GrowthRoughness
 

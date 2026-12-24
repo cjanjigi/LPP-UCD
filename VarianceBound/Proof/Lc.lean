@@ -1,7 +1,9 @@
 module
 
-public import VarianceBound.Fluctuation.Model.Normalization
 import VarianceBound.Proof.GeneralDensity
+public import VarianceBound.Common.Final
+public import VarianceBound.Fluctuation.Frozen.Results.DensityBound
+import VarianceBound.Fluctuation.Model.Normalization
 
 @[expose] public section
 

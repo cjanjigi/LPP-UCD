@@ -1,7 +1,8 @@
 module
 
-public import VarianceBound.Common.PlanDefs
 public import Mathlib.MeasureTheory.Integral.Marginal
+public import VarianceBound.Common.Local
+public import VarianceBound.Comparison.CellAdapters
 
 @[expose] public section
 

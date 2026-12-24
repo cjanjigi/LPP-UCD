@@ -1,13 +1,11 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IIDNoise
 public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAt
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLaw
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.DeterministicWidthSq
 import VarianceBound.GrowthRoughness.Proofs.Stationary.DeterministicWidthSqIdentDistrib
+public import Mathlib.Probability.IdentDistrib
 
 @[expose] public section
 

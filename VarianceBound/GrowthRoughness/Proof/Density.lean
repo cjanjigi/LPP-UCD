@@ -4,6 +4,8 @@ public import VarianceBound.GrowthRoughness.Frozen.Setting.IsDensityConstant
 import VarianceBound.GrowthRoughness.Proofs.OrthantLaw
 import VarianceBound.Proof.Lc
 import all VarianceBound.GrowthRoughness.Frozen.Setting.Hm
+import Mathlib.Probability.Independence.InfinitePi
+import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
 
 @[expose] public section
 

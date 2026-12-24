@@ -1,9 +1,11 @@
 module
 
 public import VarianceBound.Comparison.TranslationRateAux
-public import VarianceBound.Analysis.MarginalSupport
-public import VarianceBound.Comparison.Distances
-public import Mathlib.MeasureTheory.Integral.Layercake
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.MeasureTheory.Integral.Layercake
+import Mathlib.RingTheory.Finiteness.Prod
+import VarianceBound.Analysis.MarginalSupport
+import VarianceBound.Comparison.Distances
 
 @[expose] public section
 

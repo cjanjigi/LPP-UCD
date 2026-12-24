@@ -1,9 +1,6 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.Fluctuation.Frozen.Setting.IIDWeights
-public import VarianceBound.Fluctuation.Frozen.Setting.Reward
 public import VarianceBound.Fluctuation.Frozen.Setting.F
 import VarianceBound.Proofs.Results.FMeasurableMemLp
 

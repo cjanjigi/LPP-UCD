@@ -1,7 +1,15 @@
 module
 
-public import VarianceBound.Core.SegmentTailAux
-public import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import VarianceBound.Common.Basic
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Analysis.Convex.Continuous
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import VarianceBound.Analysis.LogConcavity
+import VarianceBound.Core.SegmentTailAux
+import VarianceBound.Core.Survival
 
 @[expose] public section
 

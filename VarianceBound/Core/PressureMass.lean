@@ -1,7 +1,12 @@
 module
 
-public import VarianceBound.Core.PressureMassAux
-public import VarianceBound.Comparison.Overlap
+public import VarianceBound.Common.PlanDefs3
+import Mathlib.MeasureTheory.Order.Group.Lattice
+import VarianceBound.Comparison.Overlap
+import VarianceBound.Core.FiberRatio
+import VarianceBound.Core.PressureAux
+import VarianceBound.Core.PressureMassAux
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

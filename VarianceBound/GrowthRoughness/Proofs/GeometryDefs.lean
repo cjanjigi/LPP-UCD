@@ -1,15 +1,15 @@
 module
 
 public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesAdd
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Order.Interval.Finset.Nat
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter
-open scoped BigOperators ENNReal NNReal Topology
+open scoped BigOperators
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The signed displacement underlying the scored envelope in `lem:cond(b)`. -/
 def signedOffset (D : ℕ+) (S : Substrate) (v : Fin (D : ℕ) → ℤ) : Sites D S :=

@@ -1,7 +1,9 @@
 module
 
 public import VarianceBound.Common.PlanDefs
-public import VarianceBound.Comparison.Overlap
+import Mathlib.RingTheory.Finiteness.Prod
+import VarianceBound.Comparison.Distances
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 @[expose] public section
 

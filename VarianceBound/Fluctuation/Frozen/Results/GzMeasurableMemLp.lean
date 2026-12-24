@@ -1,7 +1,5 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.Fluctuation.Frozen.Setting.IIDWeights
 public import VarianceBound.Fluctuation.Frozen.Setting.LevelVertex
 public import VarianceBound.Fluctuation.Frozen.Setting.Gz

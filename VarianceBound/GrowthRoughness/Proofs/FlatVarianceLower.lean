@@ -8,6 +8,8 @@ public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
 public import VarianceBound.GrowthRoughness.Proofs.DensityBounds
 public import VarianceBound.GrowthRoughness.Proofs.HeightWindow
 public import VarianceBound.GrowthRoughness.Proofs.HeightMoments
+import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
+import Mathlib.Probability.Independence.InfinitePi
 
 @[expose] public section
 

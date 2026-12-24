@@ -1,10 +1,11 @@
 module
 
-public import VarianceBound.Core.LocalKernel
-public import VarianceBound.Core.SegmentTailAux
-public import Mathlib.Analysis.Convex.Deriv
-public import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
-public import Mathlib.Topology.Instances.EReal.Lemmas
+public import VarianceBound.Common.Local
+import Mathlib.LinearAlgebra.AffineSpace.Slope
+import Mathlib.MeasureTheory.Measure.Haar.Unique
+import VarianceBound.Core.LocalKernel
+import VarianceBound.Core.SegmentTailAux
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

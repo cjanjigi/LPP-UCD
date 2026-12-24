@@ -1,21 +1,12 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
-public import VarianceBound.Fluctuation.Frozen.Setting.LevelVertex
 public import VarianceBound.Fluctuation.Frozen.Setting.F
-public import VarianceBound.Fluctuation.Frozen.Setting.PointReward
 public import VarianceBound.Proofs.Setting.PointRewardFinite
 public import VarianceBound.Fluctuation.Frozen.Setting.Gz
-public import VarianceBound.Proofs.Setting.FIsGreatest
-public import VarianceBound.Proofs.Setting.GIsGreatest
-public import VarianceBound.Fluctuation.Frozen.Setting.G
-public import VarianceBound.Fluctuation.Frozen.Setting.PathEndpoint
-public import VarianceBound.Fluctuation.Frozen.Setting.PathsTo
-public import VarianceBound.Fluctuation.Frozen.Setting.PathWeight
+import VarianceBound.Proofs.Setting.FIsGreatest
+import VarianceBound.Proofs.Setting.GIsGreatest
 
 @[expose] public section
-
-open MeasureTheory ProbabilityTheory
 
 namespace VarianceBound.Fluctuation
 

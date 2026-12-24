@@ -1,6 +1,8 @@
 module
 
 public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
+import Mathlib.MeasureTheory.Integral.Bochner.Set
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 @[expose] public section
 

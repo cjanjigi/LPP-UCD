@@ -1,8 +1,14 @@
 module
 
-public import VarianceBound.Core.TyingExcursionAux
-public import VarianceBound.Core.ProductivePair
-public import VarianceBound.Core.StoppedTransport
+public import VarianceBound.Common.PlanDefs3
+import VarianceBound.Core.Lift
+import VarianceBound.Core.ProductivePair
+import VarianceBound.Core.QuantileChartLaw
+import VarianceBound.Core.StoppedTransport
+import VarianceBound.Core.StoppedTransportAux
+import VarianceBound.Core.TyingExcursionAux
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

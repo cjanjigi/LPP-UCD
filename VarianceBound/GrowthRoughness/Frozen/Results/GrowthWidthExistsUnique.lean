@@ -1,6 +1,5 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsGrowthWidth
 import VarianceBound.GrowthRoughness.Proof.GrowthWidthExistsUnique
 

@@ -1,6 +1,7 @@
 module
 
 public import VarianceBound.Common.PlanDefs3
+import VarianceBound.Core.DyadicGeometryAux
 
 @[expose] public section
 

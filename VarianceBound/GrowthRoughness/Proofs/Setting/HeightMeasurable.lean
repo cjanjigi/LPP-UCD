@@ -1,20 +1,17 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Substrate
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesAdd
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Aplus
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Height
-public import VarianceBound.GrowthRoughness.Proofs.Setting.AplusNonempty
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+import VarianceBound.GrowthRoughness.Proofs.Setting.AplusNonempty
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory
+open MeasureTheory
 open scoped ENNReal NNReal
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The profile h_t in `rec` is measurable under the standing measurability assumptions
 on the noise coordinates and initial profile. -/

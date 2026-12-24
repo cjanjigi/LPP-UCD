@@ -1,12 +1,9 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
-public import VarianceBound.Fluctuation.Frozen.Setting.IIDWeights
-public import VarianceBound.Fluctuation.Frozen.Setting.LevelVertex
 public import VarianceBound.Fluctuation.Frozen.Setting.Gz
 public import VarianceBound.Fluctuation.Frozen.Results.DensityBound
 import VarianceBound.Proofs.Results.VarianceGzPos
+public import Mathlib.Probability.Moments.Variance
 
 @[expose] public section
 

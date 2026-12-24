@@ -1,7 +1,9 @@
 module
 
-public import VarianceBound.Analysis.LinePL
-public import Mathlib.MeasureTheory.Integral.Marginal
+public import VarianceBound.Analysis.LogConcavity
+public import VarianceBound.Common.Basic
+import Mathlib.MeasureTheory.Integral.Marginal
+import VarianceBound.Analysis.LinePL
 
 @[expose] public section
 

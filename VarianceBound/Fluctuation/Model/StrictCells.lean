@@ -1,8 +1,14 @@
 module
 
-public import VarianceBound.Fluctuation.Model.ProductLaw
-public import VarianceBound.Fluctuation.Model.Maximizer
-public import VarianceBound.Fluctuation.Model.Excursion
+public import VarianceBound.Analysis.LogConcavity
+public import VarianceBound.Common.Lattice
+import Mathlib.MeasureTheory.Integral.Pi
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Probability.Independence.Basic
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
+import VarianceBound.Fluctuation.Model.Maximizer
 
 @[expose] public section
 

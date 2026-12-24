@@ -1,7 +1,9 @@
 module
 
-public import VarianceBound.Core.DyadicGeometry
 public import VarianceBound.Core.QuantileChartLaw
+public import VarianceBound.Common.PlanDefs
+public import VarianceBound.Core.LocalKernel
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

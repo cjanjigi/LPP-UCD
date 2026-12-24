@@ -1,7 +1,8 @@
 module
 
 public import VarianceBound.Common.Lattice
-public import VarianceBound.Proofs.Setting.FIsGreatest
+import VarianceBound.Proofs.Setting.FIsGreatest
+import VarianceBound.Proofs.Setting.PathFinite
 
 @[expose] public section
 

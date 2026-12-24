@@ -1,8 +1,10 @@
 module
 
-public import VarianceBound.Common.PlanDefs3
-public import VarianceBound.Core.Lift
-public import VarianceBound.Core.NearTie
+public import VarianceBound.Common.PlanDefs2
+public import VarianceBound.Core.Pressure
+import Mathlib.Algebra.Order.Star.Int
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 @[expose] public section
 

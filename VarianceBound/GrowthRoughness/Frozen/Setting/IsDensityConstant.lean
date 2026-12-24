@@ -1,15 +1,10 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
 public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
-public import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Substrate
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IIDNoise
 public import VarianceBound.GrowthRoughness.Frozen.Setting.DensityWindow
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Hm
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Kappa
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 
 @[expose] public section
 

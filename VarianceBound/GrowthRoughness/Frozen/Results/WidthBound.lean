@@ -1,9 +1,5 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.GrowthRoughness.Frozen.Setting.IIDNoise
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsIndependentInitial
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsDensityConstant
 public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAt

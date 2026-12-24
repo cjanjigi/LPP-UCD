@@ -1,7 +1,9 @@
 module
 
-public import VarianceBound.Analysis.Prekopa
-public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import VarianceBound.Analysis.LogConcavity
+public import VarianceBound.Common.Basic
+import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+import VarianceBound.Analysis.Prekopa
 
 @[expose] public section
 

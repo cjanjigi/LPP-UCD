@@ -1,9 +1,14 @@
 module
 
-public import VarianceBound.Analysis.DensityEnvelope
 public import VarianceBound.Common.Final
-public import VarianceBound.Proof.DensVar
-public import VarianceBound.Proofs.Results.BoundConstPos
+public import VarianceBound.Fluctuation.Frozen.Results.DensityBound
+import Mathlib.Probability.Independence.InfinitePi
+import VarianceBound.Analysis.DensityEnvelope
+import VarianceBound.Proof.DensVar
+import VarianceBound.Proofs.Results.BoundConstPos
+import VarianceBound.Proofs.Results.FMeasurableMemLp
+import VarianceBound.Proofs.Results.GzMeasurableMemLp
+import VarianceBound.Proofs.Setting.FPointRewardEqGz
 
 @[expose] public section
 

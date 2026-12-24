@@ -6,8 +6,6 @@ import VarianceBound.Core.FailureAverage
 import VarianceBound.Core.ScaleSubsets
 import VarianceBound.Core.TyingExcursion
 import Mathlib.Analysis.Complex.ExponentialBounds
-import Mathlib.Analysis.SpecificLimits.Normed
-import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 @[expose] public section
 

@@ -1,7 +1,8 @@
 module
 
-public import VarianceBound.Comparison.CellAdapters
 public import VarianceBound.Common.Local
+public import VarianceBound.Comparison.BlockRecord
+public import VarianceBound.Fluctuation.Model.StrictCells
 
 @[expose] public section
 

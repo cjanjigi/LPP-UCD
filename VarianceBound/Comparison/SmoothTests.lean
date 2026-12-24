@@ -1,8 +1,15 @@
 module
 
 public import VarianceBound.Comparison.TranslationRate
-public import Mathlib.Analysis.Calculus.ParametricIntegral
-public import Mathlib.Geometry.Manifold.PartitionOfUnity
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.Analysis.Calculus.ParametricIntegral
+import Mathlib.Geometry.Manifold.PartitionOfUnity
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.MeasureTheory.Order.Group.Lattice
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Comparison.Distances
 
 @[expose] public section
 

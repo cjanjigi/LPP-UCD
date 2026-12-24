@@ -1,16 +1,13 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IIDNoise
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsIndependentInitial
 public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAt
-public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAtMeasurable
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsMedian
 public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthLowerBound
 public import VarianceBound.GrowthRoughness.Frozen.Setting.MeanWidth
 public import VarianceBound.GrowthRoughness.Frozen.Setting.RmsWidth
+public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAtMeasurable
 
 @[expose] public section
 

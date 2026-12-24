@@ -1,9 +1,10 @@
 module
 
-public import VarianceBound.Common.PlanDefs3
 
 import VarianceBound.Comparison.Overlap
-import Mathlib.Logic.Equiv.Fin.Basic
+public import VarianceBound.Core.Apriori
+public import VarianceBound.Core.DyadicGeometry
+import VarianceBound.Core.DyadicGeometryAux
 
 @[expose] public section
 

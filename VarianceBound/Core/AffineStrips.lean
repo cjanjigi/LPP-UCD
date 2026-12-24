@@ -1,6 +1,9 @@
 module
 
 public import VarianceBound.Common.Basic
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.UniformSpace.Uniformizable
 
 @[expose] public section
 

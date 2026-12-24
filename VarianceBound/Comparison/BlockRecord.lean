@@ -3,6 +3,11 @@ module
 public import VarianceBound.Common.Record
 public import VarianceBound.Comparison.BlockRecordAux
 public import VarianceBound.Comparison.TranslationRate
+import VarianceBound.Analysis.AffineMarginal
+import VarianceBound.Analysis.MarginalFinite
+import VarianceBound.Analysis.MarginalSupport
+import VarianceBound.Analysis.Prekopa
+import VarianceBound.Proofs.Setting.PathGeometry
 
 @[expose] public section
 

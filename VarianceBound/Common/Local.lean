@@ -2,6 +2,7 @@ module
 
 public import VarianceBound.Common.Geometry
 public import VarianceBound.Proofs.Results.DensityGeometry
+public import Mathlib.MeasureTheory.Integral.Pi
 
 @[expose] public section
 

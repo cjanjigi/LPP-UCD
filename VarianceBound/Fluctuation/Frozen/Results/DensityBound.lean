@@ -1,11 +1,7 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.Fluctuation.Frozen.Setting.IIDWeights
-public import VarianceBound.Fluctuation.Frozen.Setting.Reward
 public import VarianceBound.Fluctuation.Frozen.Setting.F
-public import VarianceBound.Fluctuation.Frozen.Results.DensityNorm
 public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
 public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
 

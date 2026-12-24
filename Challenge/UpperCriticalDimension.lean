@@ -25,6 +25,8 @@ public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsGrowthWidthFamil
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.LowerGrowthExponent
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.LowerRoughnessExponent
 public import VarianceBound.GrowthRoughness.Frozen.Results.IsMomentConstant
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
+public import Mathlib.Probability.Moments.Variance
 
 @[expose] public section
 

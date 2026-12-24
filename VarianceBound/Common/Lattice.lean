@@ -1,9 +1,10 @@
 module
 
 public import VarianceBound.Common.Basic
-public import VarianceBound.Fluctuation.Frozen.Setting.F
+public import VarianceBound.Fluctuation.Frozen.Setting.PathEndpoint
+public import VarianceBound.Fluctuation.Frozen.Setting.Reward
+import VarianceBound.Proofs.Setting.PathGeometry
 public import VarianceBound.Proofs.Setting.PathFinite
-public import VarianceBound.Proofs.Setting.PathGeometry
 
 @[expose] public section
 

@@ -1,8 +1,11 @@
 module
 
 public import VarianceBound.Common.PlanDefs2
-public import VarianceBound.Core.Lift
-public import VarianceBound.Core.QuantileChartLaw
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Core.Lift
+import VarianceBound.Core.QuantileChartLaw
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

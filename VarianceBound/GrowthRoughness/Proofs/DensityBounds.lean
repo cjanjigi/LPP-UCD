@@ -1,6 +1,7 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.DensVar
+public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
+import VarianceBound.Fluctuation.Frozen.Results.DensVar
 
 /-! Interval and second-moment bounds for a law with a finite density cap. -/
 

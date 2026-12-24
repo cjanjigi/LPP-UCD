@@ -1,8 +1,10 @@
 module
 
 public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
-public import VarianceBound.GrowthRoughness.Proofs.HeightMoments
 import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
+public import Mathlib.Probability.IdentDistrib
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLaw
+import VarianceBound.GrowthRoughness.Proofs.HeightMoments
 
 @[expose] public section
 

@@ -1,19 +1,20 @@
 module
 
-public import Mathlib.MeasureTheory.Function.L2Space
-public import VarianceBound.GrowthRoughness.Frozen.Setting.HeightMeasurable
-public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAtMeasurable
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.ExpectedWidthSq
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.LawAtEqMap
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileWidthSqCenter
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.SaturationWidth
-public import VarianceBound.GrowthRoughness.Proofs.DirectedReachability
-public import VarianceBound.GrowthRoughness.Proofs.RangeMoments
-public import VarianceBound.GrowthRoughness.Proofs.SpanBound
-public import VarianceBound.GrowthRoughness.Proofs.Stationary.CenterProfileRegularity
-public import VarianceBound.GrowthRoughness.Proofs.TVTruncation
-public import VarianceBound.GrowthRoughness.Frozen.Results.StationaryLaw
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
+import VarianceBound.GrowthRoughness.Frozen.Results.StationaryLaw
+import VarianceBound.GrowthRoughness.Frozen.Setting.HeightMeasurable
+import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAtMeasurable
+import VarianceBound.GrowthRoughness.Frozen.Stationary.LawAtEqMap
+import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
+import VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileWidthSqCenter
+import VarianceBound.GrowthRoughness.Proofs.DirectedReachability
+import VarianceBound.GrowthRoughness.Proofs.HeightMoments
+import VarianceBound.GrowthRoughness.Proofs.RangeMoments
+import VarianceBound.GrowthRoughness.Proofs.SpanBound
+import VarianceBound.GrowthRoughness.Proofs.Stationary.CenterProfileRegularity
+import VarianceBound.GrowthRoughness.Proofs.TVTruncation
 
 @[expose] public section
 

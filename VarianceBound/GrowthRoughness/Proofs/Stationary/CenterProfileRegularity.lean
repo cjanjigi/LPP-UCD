@@ -1,15 +1,14 @@
 module
 
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter
+open MeasureTheory Filter
 open scoped ENNReal Topology
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The representative map in `thm:stat` is continuous. -/
 theorem continuous_centerProfile {D : ℕ+} {L : TorusSize} :

@@ -1,12 +1,7 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.Vertex
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
-public import VarianceBound.Fluctuation.Frozen.Setting.IIDWeights
-public import VarianceBound.Fluctuation.Frozen.Setting.Level
-public import VarianceBound.Fluctuation.Frozen.Setting.Reward
 public import VarianceBound.Fluctuation.Frozen.Results.DensityBound
-public import VarianceBound.Proofs.Results.DensityCapPos
+import VarianceBound.Proofs.Results.DensityCapPos
 
 @[expose] public section
 

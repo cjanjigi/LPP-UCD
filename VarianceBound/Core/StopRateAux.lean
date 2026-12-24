@@ -1,9 +1,12 @@
 module
 
-public import VarianceBound.Common.PlanDefs2
-public import VarianceBound.Core.Lift
-public import VarianceBound.Core.DyadicGeometryAux
-public import VarianceBound.Core.Pressure
+public import VarianceBound.Common.PlanDefsAux
+public import VarianceBound.Core.LocalKernel
+import VarianceBound.Core.DyadicGeometryAux
+import VarianceBound.Core.Lift
+import VarianceBound.Core.Pressure
+import VarianceBound.Core.PressureAux
+import VarianceBound.Fluctuation.Model.ExcursionAux
 @[expose] public section
 
 open Filter Set

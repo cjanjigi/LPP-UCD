@@ -1,9 +1,11 @@
 module
 
-public import VarianceBound.GrowthRoughness.Proofs.OrthantLaw
-public import VarianceBound.GrowthRoughness.Proofs.HeightWindow
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.DeterministicHeight
+public import Mathlib.Probability.IdentDistrib
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLaw
+import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
+import VarianceBound.GrowthRoughness.Proofs.HeightWindow
+import VarianceBound.GrowthRoughness.Proofs.OrthantLaw
 
 @[expose] public section
 

@@ -1,9 +1,8 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.TransitionKernel
-public import VarianceBound.GrowthRoughness.Proofs.Stationary.CenteredUpdateMeasurable
 import all VarianceBound.GrowthRoughness.Frozen.Stationary.TransitionKernel
+import VarianceBound.GrowthRoughness.Proofs.Stationary.CenteredUpdateMeasurable
 
 @[expose] public section
 

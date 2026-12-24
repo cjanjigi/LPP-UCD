@@ -1,7 +1,11 @@
 module
 
-public import VarianceBound.Comparison.BalanceAux
-public import Mathlib.MeasureTheory.Integral.Average
+public import VarianceBound.Common.PlanDefs
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+import VarianceBound.Comparison.AffinityLoss
+import VarianceBound.Comparison.BalanceAux
+import VarianceBound.Comparison.Distances
+import VarianceBound.Comparison.Overlap
 
 @[expose] public section
 

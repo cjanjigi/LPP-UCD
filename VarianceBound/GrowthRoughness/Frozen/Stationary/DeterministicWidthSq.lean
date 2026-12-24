@@ -1,18 +1,14 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Width
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.DeterministicHeight
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter
+open Filter
 open scoped ENNReal Topology
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The squared width W̃_L(t)² under the product noise realization in `wt` and
 `thm:stat(b)`, from a deterministic initial profile g. -/

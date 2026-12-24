@@ -1,8 +1,10 @@
 module
 
 public import VarianceBound.Common.PlanDefsAux
-public import VarianceBound.Core.LatticeMarginal
-public import Mathlib.Probability.CDF
+import Mathlib.RingTheory.Finiteness.Prod
+import VarianceBound.Analysis.MarginalSupport
+import VarianceBound.Core.LatticeMarginal
+import VarianceBound.Core.LocalKernel
 
 @[expose] public section
 

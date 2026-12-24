@@ -1,6 +1,8 @@
 module
 
 public import VarianceBound.Comparison.AffinityLossAux
+import VarianceBound.Comparison.Distances
+import VarianceBound.Comparison.Overlap
 
 @[expose] public section
 

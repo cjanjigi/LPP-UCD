@@ -1,11 +1,13 @@
 module
 
 public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
-public import VarianceBound.GrowthRoughness.Proofs.HeightWindow
-public import VarianceBound.GrowthRoughness.Proofs.DirectedReachability
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.DeterministicHeight
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfileEqIff
 import all VarianceBound.GrowthRoughness.Proofs.HeightWindow
+public import VarianceBound.GrowthRoughness.Frozen.Setting.Paths
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
+import Mathlib.Tactic.Bound
+import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfileEqIff
+import VarianceBound.GrowthRoughness.Proofs.DirectedReachability
 
 @[expose] public section
 

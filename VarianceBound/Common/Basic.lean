@@ -1,8 +1,9 @@
 module
 
-public import VarianceBound.Analysis.LogConcavity
 public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.Fluctuation.Frozen.Results.DensityNorm
+public import Mathlib.Topology.Algebra.Module.Equiv.Prod
+public import Mathlib.Topology.EMetricSpace.Weak
 
 @[expose] public section
 

@@ -1,8 +1,6 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseMarginal
 
 @[expose] public section

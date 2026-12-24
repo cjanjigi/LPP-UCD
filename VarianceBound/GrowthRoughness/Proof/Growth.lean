@@ -1,12 +1,14 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.GrowthRoughness.Frozen.Results.IsMomentConstant
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsDensityConstant
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsGrowthWidth
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.DeterministicWidthSqIdentDistrib
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
-public import VarianceBound.GrowthRoughness.Proofs.FlatWidthLimit
+public import Mathlib.Probability.Moments.Variance
+import Mathlib.Probability.Independence.InfinitePi
+import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAtMeasurable
+import VarianceBound.GrowthRoughness.Frozen.Stationary.DeterministicWidthSqIdentDistrib
+import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
+import VarianceBound.GrowthRoughness.Proofs.FlatWidthLimit
 
 @[expose] public section
 

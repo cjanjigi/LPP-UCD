@@ -1,9 +1,8 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Substrate
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseMarginal
+public import Mathlib.Probability.ProductMeasure
 
 @[expose] public section
 

@@ -8,6 +8,8 @@ import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAtMeasurable
 import VarianceBound.GrowthRoughness.Proofs.HeightWindow
 import VarianceBound.Proofs.Setting.PathGeometry
 import all VarianceBound.GrowthRoughness.Frozen.Setting.Hm
+import Mathlib.Probability.Independence.InfinitePi
+import Mathlib.Tactic.Positivity.Finset
 
 @[expose] public section
 

@@ -1,11 +1,8 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenteredProfile
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.LawAt
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsStationary
 import VarianceBound.GrowthRoughness.Proof.StationaryLaw
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 @[expose] public section
 

@@ -1,9 +1,7 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenteredProfile
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.TransitionKernel
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.TransitionKernelMarkov
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 @[expose] public section
 

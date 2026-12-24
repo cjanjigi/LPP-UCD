@@ -10,8 +10,8 @@ import VarianceBound.GrowthRoughness.Frozen.Stationary.LawAtEqMap
 import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
 import VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileWidthSqCenter
 import VarianceBound.GrowthRoughness.Proofs.Stationary.CenterProfileRegularity
-import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Probability.Independence.InfinitePi
+import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAtMeasurable
 
 @[expose] public section
 

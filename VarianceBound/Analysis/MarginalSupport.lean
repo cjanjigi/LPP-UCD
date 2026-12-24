@@ -1,6 +1,8 @@
 module
 
 public import VarianceBound.Common.Basic
+public import VarianceBound.Analysis.LogConcavity
+import Mathlib.Analysis.Convex.Continuous
 
 @[expose] public section
 

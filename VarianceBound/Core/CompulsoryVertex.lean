@@ -1,8 +1,15 @@
 module
 
 public import VarianceBound.Common.PlanDefs3
-public import VarianceBound.Core.TyingExcursion
-public import VarianceBound.Fluctuation.Model.StrictCells
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import VarianceBound.Core.DyadicGeometryAux
+import VarianceBound.Core.ProductivePair
+import VarianceBound.Core.QuantileChartLaw
+import VarianceBound.Core.StoppedTransport
+import VarianceBound.Core.StoppedTransportAux
+import VarianceBound.Core.TyingExcursion
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

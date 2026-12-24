@@ -1,11 +1,10 @@
 module
 
-public import Mathlib
+public import Mathlib.Basic.Real.Basic
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter Set
-open scoped ENNReal NNReal Topology
+open Set
 
 namespace VarianceBound.Fluctuation
 

@@ -1,10 +1,13 @@
 module
 
 public import VarianceBound.Core.SegmentTailAux
-public import Mathlib.Analysis.SpecialFunctions.Stirling
-public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
-public import Mathlib.MeasureTheory.Integral.Layercake
-public import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Analysis.Real.Pi.Bounds
+import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+import Mathlib.Analysis.SpecialFunctions.Stirling
+import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.MeasureTheory.Integral.Layercake
+import VarianceBound.Fluctuation.Model.PathFacts
 
 @[expose] public section
 

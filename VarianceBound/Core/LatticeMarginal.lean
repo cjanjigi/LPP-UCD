@@ -1,7 +1,11 @@
 module
 
-public import VarianceBound.Core.LocalKernel
-public import VarianceBound.Core.LatticeArithmetic
+public import Mathlib.MeasureTheory.Integral.Marginal
+public import VarianceBound.Common.Local
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.Topology.Separation.CompletelyRegular
+import VarianceBound.Core.LatticeArithmetic
+import VarianceBound.Core.LocalKernel
 
 @[expose] public section
 

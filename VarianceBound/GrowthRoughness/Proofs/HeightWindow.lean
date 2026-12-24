@@ -3,6 +3,8 @@ module
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Height
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Hm
 import all VarianceBound.GrowthRoughness.Frozen.Setting.Hm
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Data.PNat.Basic
 
 @[expose] public section
 

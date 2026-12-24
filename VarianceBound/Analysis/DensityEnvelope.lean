@@ -1,6 +1,12 @@
 module
 
-public import VarianceBound.Analysis.MarginalFinite
+public import VarianceBound.Analysis.LogConcavity
+public import VarianceBound.Common.Basic
+import Mathlib.Analysis.Convex.Measure
+import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.Topology.Separation.CompletelyRegular
+import VarianceBound.Analysis.MarginalFinite
 
 @[expose] public section
 

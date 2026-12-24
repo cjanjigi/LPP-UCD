@@ -1,15 +1,13 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter
+open Filter
 open scoped ENNReal Topology
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The numerator and denominator of the log ratio in `exps` are taken only at
 positive width and index n ≥ 2. -/

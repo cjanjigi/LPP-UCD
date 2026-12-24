@@ -1,6 +1,13 @@
 module
 
-public import VarianceBound.Core.StoppedTransportAux
+public import VarianceBound.Common.PlanDefs2
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.Order.Separable
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Core.QuantileChartLaw
+import VarianceBound.Core.StoppedTransportAux
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

@@ -1,8 +1,14 @@
 module
 
-public import VarianceBound.Core.FiberRatioAux
-public import VarianceBound.Core.Lift
-public import VarianceBound.Core.PressureAux
+public import VarianceBound.Common.PlanDefs
+public import VarianceBound.Core.DyadicGeometry
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import VarianceBound.Core.DyadicGeometryAux
+import VarianceBound.Core.FiberRatioAux
+import VarianceBound.Core.Lift
+import VarianceBound.Core.PressureAux
+import VarianceBound.Fluctuation.Model.Excursion
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

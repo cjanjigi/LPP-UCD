@@ -6,6 +6,7 @@ import VarianceBound.Core.CompulsoryVertex
 import VarianceBound.Core.GoodScales
 import VarianceBound.Core.MinimalFailure
 import VarianceBound.Core.SurvivingScales
+import VarianceBound.Fluctuation.Model.PathFacts
 
 @[expose] public section
 

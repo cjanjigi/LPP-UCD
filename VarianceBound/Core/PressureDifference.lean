@@ -1,10 +1,16 @@
 module
 
 public import VarianceBound.Common.PlanDefs3
-public import VarianceBound.Core.PressureDifferenceAux
-public import VarianceBound.Core.StopRate
-public import VarianceBound.Core.StoppedTransport
-public import Mathlib.MeasureTheory.Measure.TotalVariation.Basic
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Measure.TotalVariation.Basic
+import Mathlib.MeasureTheory.Order.Group.Lattice
+import VarianceBound.Comparison.Distances
+import VarianceBound.Core.PressureDifferenceAux
+import VarianceBound.Core.QuantileChartLaw
+import VarianceBound.Core.RegularScale
+import VarianceBound.Core.StopRate
+import VarianceBound.Core.StoppedTransport
+import VarianceBound.Core.StoppedTransportAux
 
 @[expose] public section
 

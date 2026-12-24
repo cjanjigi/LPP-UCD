@@ -4,6 +4,7 @@ public import VarianceBound.Common.PlanDefs3
 
 import VarianceBound.Core.FailureAverageAux
 import VarianceBound.Core.TyingExcursion
+import VarianceBound.Core.ProductivePair
 
 @[expose] public section
 

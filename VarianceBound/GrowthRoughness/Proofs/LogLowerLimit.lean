@@ -1,6 +1,9 @@
 module
 
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.LogWidthRatio
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.EuclideanDomain.Basic
+import Mathlib.Algebra.EuclideanDomain.Field
 
 @[expose] public section
 

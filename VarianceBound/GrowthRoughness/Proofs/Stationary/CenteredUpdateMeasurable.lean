@@ -1,19 +1,19 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesAdd
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Update
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Aplus
-public import VarianceBound.GrowthRoughness.Proofs.Setting.AplusNonempty
-public import VarianceBound.GrowthRoughness.Proofs.Stationary.CenterProfileRegularity
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+import VarianceBound.GrowthRoughness.Proofs.Setting.AplusNonempty
+import VarianceBound.GrowthRoughness.Proofs.Stationary.CenterProfileRegularity
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter
+open MeasureTheory Filter
 open scoped ENNReal Topology
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The centered one-layer update in `thm:stat(a)` is measurable. -/
 theorem measurable_centeredUpdate {D : ℕ+} {L : TorusSize} :

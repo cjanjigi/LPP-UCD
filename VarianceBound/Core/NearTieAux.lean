@@ -1,7 +1,12 @@
 module
 
-public import VarianceBound.Analysis.AffineMarginal
 public import VarianceBound.Comparison.TranslationRate
+import Mathlib.MeasureTheory.Integral.Bochner.Set
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Analysis.AffineMarginal
+import VarianceBound.Analysis.MarginalFinite
 
 @[expose] public section
 

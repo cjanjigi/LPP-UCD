@@ -1,14 +1,19 @@
 module
 
-public import VarianceBound.GrowthRoughness.Proofs.ConditionalHeights
-public import VarianceBound.GrowthRoughness.Proofs.SampleSites
-public import VarianceBound.GrowthRoughness.Proofs.FarGeometry
-public import VarianceBound.GrowthRoughness.Proofs.DensityBounds
 public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
-public import VarianceBound.GrowthRoughness.Frozen.Setting.HeightMeasurable
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsDensityConstant
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsIndependentInitial
-public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAtMeasurable
+public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAt
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.MeasureTheory.Order.Group.Lattice
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
+import VarianceBound.GrowthRoughness.Frozen.Setting.HeightMeasurable
+import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAtMeasurable
+import VarianceBound.GrowthRoughness.Proofs.ConditionalHeights
+import VarianceBound.GrowthRoughness.Proofs.DensityBounds
+import VarianceBound.GrowthRoughness.Proofs.FarGeometry
+import VarianceBound.GrowthRoughness.Proofs.SampleSites
 
 @[expose] public section
 

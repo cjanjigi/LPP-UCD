@@ -1,8 +1,11 @@
 module
 
-public import VarianceBound.Analysis.Prekopa
 public import VarianceBound.Comparison.TranslationRate
-public import Mathlib.Analysis.Convex.Deriv
+import Mathlib.Analysis.Convex.Deriv
+import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+import Mathlib.RingTheory.Finiteness.Prod
+import VarianceBound.Analysis.Prekopa
+import VarianceBound.Comparison.Distances
 
 @[expose] public section
 

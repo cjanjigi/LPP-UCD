@@ -1,7 +1,11 @@
 module
 
 public import VarianceBound.Core.DyadicGeometry
-public import VarianceBound.Core.Flux
+public import VarianceBound.Common.PlanDefs
+public import VarianceBound.Core.NearTie
+import VarianceBound.Comparison.Overlap
+import VarianceBound.Core.DyadicGeometryAux
+import VarianceBound.Core.Flux
 
 @[expose] public section
 

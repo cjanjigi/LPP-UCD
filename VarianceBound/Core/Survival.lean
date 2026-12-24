@@ -1,6 +1,11 @@
 module
 
 public import VarianceBound.Common.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Analysis.Convex.Deriv
+import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+import Mathlib.Probability.CDF
+import VarianceBound.Analysis.LogConcavity
 
 @[expose] public section
 

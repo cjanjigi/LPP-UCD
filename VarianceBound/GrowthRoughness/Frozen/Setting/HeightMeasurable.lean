@@ -1,23 +1,15 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
-public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
-public import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Substrate
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesAdd
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Aplus
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Height
 import VarianceBound.GrowthRoughness.Proofs.Setting.HeightMeasurable
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory
+open MeasureTheory
 open scoped ENNReal NNReal
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The profile h_t in `rec` is measurable under the standing measurability assumptions
 on the noise coordinates and initial profile. -/

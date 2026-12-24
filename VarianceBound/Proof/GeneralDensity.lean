@@ -1,9 +1,14 @@
 module
 
 public import VarianceBound.Common.Final
-public import VarianceBound.Fluctuation.Model.Continuation
-public import VarianceBound.Fluctuation.Model.OriginDensity
-public import VarianceBound.Proof.DyadicDensity
+public import VarianceBound.Common.Lattice
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.Fluctuation.Model.Continuation
+import VarianceBound.Fluctuation.Model.OriginDensity
+import VarianceBound.Fluctuation.Model.ProductLaw
+import VarianceBound.Proof.DyadicDensity
+import VarianceBound.Proofs.Setting.PathFinite
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
 public import VarianceBound.Fluctuation.Frozen.Results.DensityNorm
+public import Mathlib.Probability.Density
 
 @[expose] public section
 

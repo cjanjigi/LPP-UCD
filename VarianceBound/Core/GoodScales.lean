@@ -5,7 +5,6 @@ public import VarianceBound.Common.PlanDefs3
 import VarianceBound.Core.GoodScalesAux
 import VarianceBound.Core.FailureAverageAux
 import VarianceBound.Core.ProductivePair
-import Mathlib.Analysis.SpecialFunctions.Exp
 
 @[expose] public section
 

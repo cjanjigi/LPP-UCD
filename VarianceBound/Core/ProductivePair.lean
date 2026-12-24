@@ -1,10 +1,13 @@
 module
 
 public import VarianceBound.Common.PlanDefs3
-public import VarianceBound.Core.DyadicGeometry
-public import VarianceBound.Core.PressureMass
-public import VarianceBound.Core.TransferLaw
-public import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.MeasureTheory.Order.Group.Lattice
+import VarianceBound.Core.PressureMass
+import VarianceBound.Core.StoppedTransport
+import VarianceBound.Core.StoppedTransportAux
+import VarianceBound.Core.TransferLaw
+import VarianceBound.Fluctuation.Model.ExcursionAux
 
 @[expose] public section
 

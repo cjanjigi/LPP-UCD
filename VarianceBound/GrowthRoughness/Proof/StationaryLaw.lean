@@ -2,10 +2,11 @@ module
 
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.IsStationary
 public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
-public import VarianceBound.GrowthRoughness.Proofs.ProbabilityTV
-public import VarianceBound.GrowthRoughness.Proofs.ProbabilityTVLimit
-public import VarianceBound.GrowthRoughness.Proofs.ResetCoupling
-public import Mathlib.MeasureTheory.Integral.Layercake
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
+import Mathlib.MeasureTheory.Integral.Layercake
+import VarianceBound.GrowthRoughness.Proofs.ProbabilityTV
+import VarianceBound.GrowthRoughness.Proofs.ProbabilityTVLimit
+import VarianceBound.GrowthRoughness.Proofs.ResetCoupling
 
 @[expose] public section
 

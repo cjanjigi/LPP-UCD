@@ -1,10 +1,11 @@
 module
 
-public import Mathlib
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter Set
+open MeasureTheory Filter Set
 open scoped ENNReal NNReal Topology
 
 namespace VarianceBound.Fluctuation

@@ -5,12 +5,10 @@ public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenteredProfile
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter
+open Filter
 open scoped ENNReal Topology
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- Squared width W̃_L² on profiles modulo constants, as used in `thm:stat(b)`. -/
 noncomputable def profileWidthSq {D : ℕ+} {L : TorusSize} (h : CenteredProfile D L) : ℝ :=

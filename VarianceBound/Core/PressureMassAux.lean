@@ -1,8 +1,15 @@
 module
 
-public import VarianceBound.Common.PlanDefs3
-public import VarianceBound.Core.FiberRatio
-public import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import VarianceBound.Common.PlanDefs
+public import VarianceBound.Core.DyadicGeometry
+public import VarianceBound.Core.Pressure
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Analysis.Convex.Continuous
+import Mathlib.Analysis.Convex.Measure
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import VarianceBound.Core.FiberRatio
+import VarianceBound.Core.PressureAux
 
 @[expose] public section
 

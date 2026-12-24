@@ -1,10 +1,14 @@
 module
 
 public import VarianceBound.Common.Basic
-public import VarianceBound.Fluctuation.Frozen.Results.DensityBound
 public import VarianceBound.Fluctuation.Frozen.Results.LogVarianceRatio
 public import VarianceBound.Fluctuation.Frozen.Results.MaxBallMass
 public import VarianceBound.Fluctuation.Frozen.Results.VarianceLowerBound
+public import VarianceBound.Fluctuation.Frozen.Results.DecayExponent
+public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
+public import VarianceBound.Fluctuation.Frozen.Setting.F
+public import VarianceBound.Fluctuation.Frozen.Setting.Gz
+public import VarianceBound.Fluctuation.Frozen.Setting.IIDWeights
 public import VarianceBound.Proofs.Results.GzMeasurableMemLp
 
 @[expose] public section

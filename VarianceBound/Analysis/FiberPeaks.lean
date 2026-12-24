@@ -1,7 +1,9 @@
 module
 
-public import VarianceBound.Analysis.MarginalFinite
-public import VarianceBound.Analysis.MarginalSupport
+public import VarianceBound.Analysis.LogConcavity
+public import VarianceBound.Common.Basic
+import VarianceBound.Analysis.MarginalFinite
+import VarianceBound.Analysis.MarginalSupport
 
 @[expose] public section
 

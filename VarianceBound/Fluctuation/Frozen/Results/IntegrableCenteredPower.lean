@@ -1,7 +1,7 @@
 module
 
-public import Mathlib
 import VarianceBound.Proofs.Results.IntegrableCenteredPower
+public import Mathlib.MeasureTheory.Function.L1Space.Integrable
 
 @[expose] public section
 

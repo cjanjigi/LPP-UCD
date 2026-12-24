@@ -1,9 +1,9 @@
 module
 
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.ExpectedWidthSq
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLaw
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesZero
-public import VarianceBound.GrowthRoughness.Proofs.FlatWidthCovariance
+public import Mathlib.Probability.Moments.Variance
+import VarianceBound.GrowthRoughness.Proofs.FlatWidthCovariance
+import VarianceBound.GrowthRoughness.Proofs.HeightMoments
 
 @[expose] public section
 

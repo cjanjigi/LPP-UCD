@@ -1,6 +1,7 @@
 module
 
 public import VarianceBound.Fluctuation.Frozen.Setting.LogConcaveDensity
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 @[expose] public section
 

@@ -1,6 +1,9 @@
 module
 
 public import VarianceBound.Core.QuantileChart
+public import VarianceBound.Core.LocalKernel
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import VarianceBound.Core.LatticeMarginal
 
 @[expose] public section
 

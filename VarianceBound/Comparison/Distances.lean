@@ -1,9 +1,9 @@
 module
 
 public import VarianceBound.Common.Basic
-public import Mathlib.MeasureTheory.Integral.MeanInequalities
-public import Mathlib.MeasureTheory.VectorMeasure.WithDensityVec
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
+import Mathlib.MeasureTheory.VectorMeasure.WithDensityVec
+import Mathlib.Tactic.NormNum.RealSqrt
 
 @[expose] public section
 

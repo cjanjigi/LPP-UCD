@@ -1,10 +1,11 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
 public import VarianceBound.GrowthRoughness.Frozen.Results.IsMomentConstant
 public import VarianceBound.GrowthRoughness.Frozen.Setting.IsDensityConstant
 public import VarianceBound.GrowthRoughness.Frozen.Setting.WidthProbabilityBound
-public import VarianceBound.GrowthRoughness.Frozen.Results.WidthBound
+import VarianceBound.Fluctuation.Frozen.Results.DensityNormPosFinite
+import VarianceBound.GrowthRoughness.Frozen.Results.WidthBound
+import VarianceBound.GrowthRoughness.Frozen.Setting.WidthAtMeasurable
 
 @[expose] public section
 

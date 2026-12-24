@@ -1,8 +1,11 @@
 module
 
 public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
-public import VarianceBound.GrowthRoughness.Proofs.FarGeometry
-public import VarianceBound.GrowthRoughness.Proofs.SampleSitesAux
+public import VarianceBound.GrowthRoughness.Frozen.Setting.Width
+import VarianceBound.GrowthRoughness.Proofs.FarGeometry
+import VarianceBound.GrowthRoughness.Proofs.SampleSitesAux
+import Mathlib.Algebra.Order.Star.Basic
+import Mathlib.Basic.Real.Star
 
 @[expose] public section
 

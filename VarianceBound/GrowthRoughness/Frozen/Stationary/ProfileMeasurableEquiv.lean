@@ -1,17 +1,17 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileHomeomorph
 import all VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileHomeomorph
 import VarianceBound.GrowthRoughness.Proofs.Stationary.CenterProfileRegularity
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenteredProfile
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileSetoid
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter
+open MeasureTheory Filter
 open scoped ENNReal Topology
 
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- The quotient σ-algebra in `thm:stat` agrees with the Borel subspace σ-algebra on
 the representatives vanishing at 0. -/

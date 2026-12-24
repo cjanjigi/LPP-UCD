@@ -1,10 +1,13 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
 public import VarianceBound.Fluctuation.Frozen.Results.BallMass
 public import VarianceBound.Fluctuation.Frozen.Results.MomentInf
 public import VarianceBound.Proofs.Results.DensityCapPos
-public import VarianceBound.Proofs.Results.IntegrableCenteredPower
+public import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+import Mathlib.MeasureTheory.Integral.Layercake
+import Mathlib.MeasureTheory.Order.Group.Lattice
+import VarianceBound.Proofs.Results.IntegrableCenteredPower
 
 @[expose] public section
 

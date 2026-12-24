@@ -2,10 +2,13 @@ module
 
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.DeterministicHeight
-public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
 public import VarianceBound.GrowthRoughness.Proofs.GeometryDefs
-public import VarianceBound.GrowthRoughness.Proofs.ResetPath
-public import VarianceBound.Proofs.Results.DensityGeometry
+public import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLaw
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Topology.UniformSpace.Uniformizable
+import VarianceBound.GrowthRoughness.Frozen.Stationary.NoiseLawIid
+import VarianceBound.GrowthRoughness.Proofs.ResetPath
+import VarianceBound.Proofs.Results.DensityGeometry
 
 @[expose] public section
 

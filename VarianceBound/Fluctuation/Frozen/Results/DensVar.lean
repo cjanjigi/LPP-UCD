@@ -1,10 +1,10 @@
 module
 
-public import VarianceBound.Fluctuation.Frozen.Results.HasDensityBound
 public import VarianceBound.Fluctuation.Frozen.Results.DensityCapPos
 public import VarianceBound.Fluctuation.Frozen.Results.BallMass
 public import VarianceBound.Fluctuation.Frozen.Results.MomentInf
 import VarianceBound.Proof.DensVar
+public import Mathlib.Probability.Moments.Variance
 
 @[expose] public section
 

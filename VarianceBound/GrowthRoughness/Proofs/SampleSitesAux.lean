@@ -1,7 +1,7 @@
 module
 
-public import Mathlib
 public import VarianceBound.GrowthRoughness.Frozen.Setting.Width
+import Mathlib.Tactic.Positivity.Finset
 
 @[expose] public section
 

@@ -1,9 +1,14 @@
 module
 
-public import VarianceBound.Core.Survival
-public import VarianceBound.Fluctuation.Model.PathFacts
-public import VarianceBound.Fluctuation.Model.ProductLaw
-public import Mathlib.Geometry.Euclidean.Volume.Basic
+public import VarianceBound.Common.Lattice
+import Mathlib.Algebra.Order.Archimedean.Real.Hom
+import Mathlib.Geometry.Euclidean.Volume.Basic
+import Mathlib.Geometry.Euclidean.Volume.MeasureSimplex
+import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+import Mathlib.Probability.Independence.Basic
+import VarianceBound.Core.Survival
+import VarianceBound.Fluctuation.Model.PathFacts
+import VarianceBound.Proofs.Setting.PathFinite
 
 @[expose] public section
 

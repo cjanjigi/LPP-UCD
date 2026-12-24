@@ -1,6 +1,7 @@
 module
 
-public import VarianceBound.Analysis.TruncatedPL
+public import VarianceBound.Common.Basic
+import VarianceBound.Analysis.TruncatedPL
 
 @[expose] public section
 

@@ -1,6 +1,7 @@
 module
 
-public import VarianceBound.Fluctuation.Model.PathFacts
+public import VarianceBound.Common.Lattice
+import VarianceBound.Fluctuation.Model.PathFacts
 
 @[expose] public section
 

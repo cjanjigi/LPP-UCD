@@ -1,19 +1,13 @@
 module
 
-public import VarianceBound.GrowthRoughness.Frozen.Setting.TorusSize
-public import VarianceBound.GrowthRoughness.Frozen.Setting.Sites
-public import VarianceBound.GrowthRoughness.Frozen.Setting.SitesZero
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.ProfileSetoid
 public import VarianceBound.GrowthRoughness.Frozen.Stationary.CenterProfile
+import Mathlib.Tactic.Ring.Basic
+import Mathlib.Tactic.Linarith
 
 @[expose] public section
 
-open MeasureTheory ProbabilityTheory Filter
-open scoped ENNReal Topology
-
 namespace VarianceBound.GrowthRoughness
-
-open VarianceBound.Fluctuation
 
 /-- Subtracting h(0) identifies exactly the equivalence classes modulo constants of
 `thm:stat`. -/
