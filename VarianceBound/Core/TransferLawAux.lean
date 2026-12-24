@@ -103,6 +103,33 @@ theorem Φ_contract (τ : Transport hf c G) (t : ℝ) (μ : SignedMeasure (Ωπ 
       rw [e.comap_apply]
       exact measure_mono (subset_univ _)
 
+/-- Composition of partially defined maps, for arbitrary sets and maps. If `W` is the set where
+`S` is defined and lands in `V`, and `R` is `T ∘ S` there, then the points that `S` and then `T`
+send into `H` are the points that `R` sends into `H`.
+
+`Φ_comp` applies this instead of arguing about `U_success` directly, which makes the kernel
+unfold the construction of the moves. -/
+private theorem image_preimage_comp {Ω : Type*} {U V W : Set Ω}
+    (S : U → Ω) (T : V → Ω) (R : W → Ω)
+    (hW : ∀ w, w ∈ W ↔ ∃ h : w ∈ U, S ⟨w, h⟩ ∈ V)
+    (hR : ∀ (w : W) (h : w.val ∈ U) (h' : S ⟨w.val, h⟩ ∈ V), R w = T ⟨S ⟨w.val, h⟩, h'⟩)
+    (H : Set Ω) :
+    Subtype.val '' {a : U | S a ∈ Subtype.val '' {z : V | T z ∈ H}} =
+      Subtype.val '' {w : W | R w ∈ H} := by
+  ext w
+  constructor
+  · rintro ⟨a, ⟨z, hz, hza⟩, rfl⟩
+    have hV : S a ∈ V := hza ▸ z.property
+    refine ⟨⟨a.val, (hW a.val).2 ⟨a.property, hV⟩⟩, ?_, rfl⟩
+    have hz' : (⟨S a, hV⟩ : V) = z := Subtype.ext hza.symm
+    rw [mem_ofPred_eq, hR _ a.property hV, hz']
+    exact hz
+  · rintro ⟨a, ha, rfl⟩
+    obtain ⟨hU, hV⟩ := (hW a.val).1 a.property
+    refine ⟨⟨a.val, hU⟩, ⟨⟨S ⟨a.val, hU⟩, hV⟩, ?_, rfl⟩, rfl⟩
+    rw [mem_ofPred_eq, ← hR a hU hV]
+    exact ha
+
 /-- Composing the restricted pushforwards in `eq:law` uses both strict
 success-domain composition and agreement of the endpoints. -/
 theorem Φ_comp (τ : Transport hf c G) (s t : ℝ) (hs : 0 ≤ s) (ht : 0 ≤ t)
@@ -111,27 +138,9 @@ theorem Φ_comp (τ : Transport hf c G) (s t : ℝ) (hs : 0 ≤ s) (ht : 0 ≤ t
   apply VectorMeasure.ext
   intro H hH
   rw [Φ_apply _ _ _ hH, Φ_apply _ _ _ (measurable_success_event τ t hH), Φ_apply _ _ _ hH]
-  congr 1
-  ext w
-  constructor
-  · rintro ⟨a, ⟨z, hz, heq⟩, rfl⟩
-    have hw : a.val ∈ U_success hf c G (s + t) := by
-      rw [τ.compose_U s t hs ht]
-      exact ⟨a.property, heq ▸ z.property⟩
-    refine ⟨⟨a.val, hw⟩, ?_, rfl⟩
-    have hend := τ.compose_T s t hs ht ⟨a.val, hw⟩
-    change (τ.T (s + t) ⟨a.val, hw⟩).val = (τ.T t (afterFirstMove τ s t hs ht ⟨a.val, hw⟩)).val at hend
-    have hz' : afterFirstMove τ s t hs ht ⟨a.val, hw⟩ = z := Subtype.ext heq.symm
-    change (τ.T (s + t) ⟨a.val, hw⟩).val ∈ H
-    change (τ.T t z).val ∈ H at hz
-    rwa [hend, hz']
-  · rintro ⟨a, ha, rfl⟩
-    have he := (Set.ext_iff.mp (τ.compose_U s t hs ht) a.val).mp a.property
-    refine ⟨⟨a.val, he.choose⟩, ⟨afterFirstMove τ s t hs ht a, ?_, rfl⟩, rfl⟩
-    change (τ.T t (afterFirstMove τ s t hs ht a)).val ∈ H
-    rw [← show (τ.T (s + t) a).val = (τ.T t (afterFirstMove τ s t hs ht a)).val from
-      τ.compose_T s t hs ht a]
-    exact ha
+  exact congrArg μ (image_preimage_comp (fun w => (τ.T s w).val) (fun w => (τ.T t w).val)
+    (fun w => (τ.T (s + t) w).val) (fun w => Set.ext_iff.mp (τ.compose_U s t hs ht) w)
+    (fun w _ _ => τ.compose_T s t hs ht w) H)
 
 /-- The telescoping estimate of `eq:law` iterates the full variation
 error at a fixed step size. -/
