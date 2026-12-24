@@ -1,0 +1,34 @@
+.lake/
+.DS_Store
+.nvimlog
+.env
+.env.*
+!.env.example
+*.log
+*.olean
+*.ilean
+*.trace
+__pycache__/
+*.pyc
+.claude/settings.local.json
+.codex/
+.vscode/
+.idea/
+
+# Papers and books by others stay out. Compiled manuscripts from this project are allowed.
+*.pdf
+*.PDF
+*.ps
+*.djvu
+*.epub
+!manuscripts/**/*.pdf
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc

@@ -1,0 +1,41 @@
+name: Set up Lean proof checks
+description: Install the pinned Lean toolchain, bubblewrap, and the Mathlib cache.
+runs:
+  using: composite
+  steps:
+    - name: Free runner disk space
+      shell: bash
+      run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet
+
+    - name: Install bubblewrap and enable user namespaces
+      shell: bash
+      run: |
+        sudo apt-get update
+        sudo apt-get install --yes bubblewrap
+        if [ -e /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+        fi
+        test "$(cat /proc/sys/user/max_user_namespaces)" -gt 0
+
+    - name: Install checksum-verified Elan
+      env:
+        ELAN_VERSION: v4.2.4
+        ELAN_SHA256: 42b94d4244e8353142c456ec0e4ca6528fd898a6c604d4059f494e706e431f63
+      shell: bash
+      run: |
+        archive="$RUNNER_TEMP/elan-${ELAN_VERSION}.tar.gz"
+        install_dir="$RUNNER_TEMP/elan-${ELAN_VERSION}"
+        mkdir -p "$install_dir"
+        curl --fail --location --retry 3 \
+          "https://github.com/leanprover/elan/releases/download/${ELAN_VERSION}/elan-x86_64-unknown-linux-gnu.tar.gz" \
+          --output "$archive"
+        printf '%s  %s\n' "$ELAN_SHA256" "$archive" | sha256sum --check
+        tar -xzf "$archive" -C "$install_dir"
+        "$install_dir/elan-init" -y --no-modify-path --default-toolchain none
+        echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+        "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+        echo "$(dirname "$("$HOME/.elan/bin/elan" which lean)")" >> "$GITHUB_PATH"
+
+    - name: Fetch Mathlib cache
+      shell: bash
+      run: lake exe cache get

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dependency graph · LPP-UCD</title>
+  <link rel="stylesheet" href="assets/map.css">
+  <script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
+  <script defer src="assets/map.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#reading-panel">Skip to result details</a>
+  <header class="page-header">
+    <div class="header-line">
+      <a class="brand" href="https://github.com/cjanjigi/LPP-UCD">LPP-UCD</a>
+      <span class="preview-label">Dependency graph</span>
+      <a id="static-link" href="https://github.com/cjanjigi/LPP-UCD#readme">Static graph</a>
+    </div>
+    <label class="paper-picker" for="map-select">Manuscript
+      <select id="map-select">
+        <option value="variance-lower-bound">Variance lower bounds for passage times in directed last-passage percolation</option>
+        <option value="upper-critical-dimension">Absence of a finite upper critical dimension in directed last-passage percolation</option>
+      </select>
+    </label>
+    <h1 id="map-title">Dependency graph</h1>
+    <p id="map-provenance" class="provenance"></p>
+  </header>
+
+  <main>
+    <div class="map-toolbar" aria-label="Map controls">
+      <div class="search-wrap">
+        <label class="sr-only" for="result-search">Find a result by number or title</label>
+        <input id="result-search" type="search" autocomplete="off" placeholder="Find a theorem, lemma or number" aria-controls="search-results" aria-expanded="false">
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+      <div class="button-group">
+        <button id="expand-all" type="button">Expand all</button>
+        <button id="collapse-all" type="button">Collapse all</button>
+        <button id="fit-map" type="button">Fit graph</button>
+      </div>
+      <label class="external-toggle"><input id="show-external" type="checkbox">Cited results</label>
+    </div>
+
+    <div class="legend" aria-label="Lean status">
+      <span class="status formalized">✓ Formalized</span>
+      <span class="status partial">◐ Formalized for A₊</span>
+      <span class="status lemma">• Lean lemma</span>
+      <span class="status none">○ Not formalized</span>
+      <span class="arrow-key">A → B means that the written proof of B uses A.</span>
+    </div>
+
+    <div class="workspace">
+      <section class="graph-region" aria-labelledby="graph-heading">
+        <div class="graph-caption">
+          <h2 id="graph-heading">Results and their uses<sup class="design-credit-ref"><a href="#graph-design-footnote" id="graph-design-reference" aria-label="Read graph design credit">1</a></sup></h2>
+          <p>Click a group to open it. Drag to move; use + and − to zoom. Select a result to trace its arrows.</p>
+        </div>
+        <div id="graph" role="img" aria-label="Interactive dependence graph. Results can also be selected through search or the all-results list."></div>
+        <p id="graph-error" class="notice" hidden></p>
+        <div class="graph-bottom">
+          <p id="graph-summary" role="status" aria-live="polite">Loading the graph…</p>
+          <div class="zoom-controls" aria-label="Graph zoom">
+            <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+            <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+            <button id="focus-result" type="button" disabled>Focus result</button>
+          </div>
+        </div>
+      </section>
+
+      <aside id="reading-panel" class="reading-panel" aria-label="Result details" tabindex="-1">
+        <div id="result-detail" aria-live="polite"></div>
+        <details id="all-results" class="all-results">
+          <summary id="all-results-title">All results</summary>
+          <div id="result-list"></div>
+        </details>
+      </aside>
+    </div>
+    <footer class="design-credit" id="graph-design-footnote">
+      <p><a href="#graph-design-reference" aria-label="Back to graph title">1.</a> Interactive graph design adapted from Scott Armstrong’s <a href="https://scottnarmstrong.github.io/hcp-visual-paper/" target="_blank" rel="noopener noreferrer"><cite>Homogenization at a polynomial scale in high contrast</cite></a>.</p>
+    </footer>
+  </main>
+</body>
+</html>

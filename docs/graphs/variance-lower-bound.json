@@ -1,0 +1,1111 @@
+{
+  "slug": "variance-lower-bound",
+  "title": "Variance lower bounds for passage times in directed last-passage percolation",
+  "short_title": "Variance lower bound",
+  "provenance": "Written by Claude Opus 5.5 and Astra 6.3. It has not been reviewed.",
+  "manuscript": "manuscripts/variance-lower-bound/variance-lpp-standalone.pdf",
+  "groups": [
+    {
+      "id": "main",
+      "title": "Main results",
+      "summary": "The density bound, the variance bound it implies, and the reduction to dyadic path lengths."
+    },
+    {
+      "id": "rates",
+      "title": "Translation rates",
+      "summary": "How much a log-concave law changes under a small translation."
+    },
+    {
+      "id": "apriori",
+      "title": "Excursions and the a priori bound",
+      "summary": "Optimality of the geodesic as a family of gap conditions, and a first bound on translation rates."
+    },
+    {
+      "id": "balance",
+      "title": "Balanced transfers",
+      "summary": "Near equality of translation rates across scales forces near invariance under moving weight between two blocks."
+    },
+    {
+      "id": "lift",
+      "title": "Changing the weight of one block",
+      "summary": "A change of variables that changes a block sum in the environment while keeping the local optimality conditions."
+    },
+    {
+      "id": "one",
+      "title": "Transfer at one scale",
+      "summary": "A transfer of weight between two blocks succeeds with probability bounded below."
+    },
+    {
+      "id": "many",
+      "title": "Transfers at many scales",
+      "summary": "Transfers at a positive fraction of the scales succeed simultaneously."
+    },
+    {
+      "id": "finish",
+      "title": "The compulsory vertex",
+      "summary": "Comparing only with paths through one vertex turns the transfers into a gain that grows with the path length."
+    }
+  ],
+  "results": [
+    {
+      "id": "theorem-2.1",
+      "label": "Theorem 2.1",
+      "title": "Density bound for the passage time",
+      "group": "main",
+      "page": 3,
+      "summary": "For i.i.d. weights with a log-concave density $f$, the density of $L_{0,(n;b)}$ is at most $C_d\\|f\\|_\\infty n^{-c/d^2}$, for every path length $n\\ge1$ and every deterministic terminal reward $b$. The constant $c>0$ is absolute.",
+      "lean": {
+        "status": "formalized",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "lc",
+            "file": "VarianceBound/Fluctuation/Frozen/Results/Lc.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-2.2",
+      "label": "Lemma 2.2",
+      "title": "A bounded density forces a large variance",
+      "group": "main",
+      "page": 4,
+      "summary": "A real random variable whose density is at most $\\kappa$ has variance at least $1/(12\\kappa^2)$ when its second moment is finite.",
+      "lean": {
+        "status": "formalized",
+        "scope": "The moment bound assumes that the moment of order $q$ is finite.",
+        "declarations": [
+          {
+            "name": "dens_var",
+            "file": "VarianceBound/Fluctuation/Frozen/Results/DensVar.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-2.3",
+      "label": "Corollary 2.3",
+      "title": "Variance and concentration bounds",
+      "group": "main",
+      "page": 4,
+      "summary": "The variance of $L_{0,z}$ is at least $n^{2c/d^2}/(12C_d^2\\|f\\|_\\infty^2)$, where $n$ is the level of $z$. Intervals of length $o(n^{c/d^2})$ have vanishing probability under the law of $L_{0,z}$.",
+      "lean": {
+        "status": "formalized",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "lcvar",
+            "file": "VarianceBound/Fluctuation/Frozen/Results/LcVar.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "remark-2.4",
+      "label": "Remark 2.4",
+      "title": "Consequence for the fluctuation exponent",
+      "group": "main",
+      "page": 4,
+      "summary": "The exponent $\\chi$, when it exists, satisfies $\\chi\\ge c/d^2$ in every dimension $d$. The lower bound tends to zero as $d\\to\\infty$.",
+      "lean": {
+        "status": "remark",
+        "scope": "The lower bound on the liminf is part of Corollary 2.3.",
+        "declarations": []
+      }
+    },
+    {
+      "id": "lemma-3.1",
+      "label": "Lemma 3.1",
+      "title": "Formula for the translation rate",
+      "group": "rates",
+      "page": 5,
+      "summary": "The translation rate $A(p,v)$ of a log-concave density $p$ in a direction $v$ is the integral of the maxima of $p$ along lines parallel to $v$. It controls the total variation distance between $p$ and its translates from above and below.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "rate_peak",
+            "file": "VarianceBound/Comparison/TranslationRate.lean"
+          },
+          {
+            "name": "overlap_bound",
+            "file": "VarianceBound/Comparison/Overlap.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.2",
+      "label": "Lemma 3.2",
+      "title": "Comparison with the Hellinger integral",
+      "group": "rates",
+      "page": 6,
+      "summary": "The smoothed rate $\\bar H(p,v)$ is comparable to $\\sqrt{A(p,v)}$, with absolute constants.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "hellinger_rate",
+            "file": "VarianceBound/Comparison/Overlap.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.3",
+      "label": "Lemma 3.3",
+      "title": "Translation rate through test functions",
+      "group": "rates",
+      "page": 6,
+      "summary": "$A(p,v)$ is the supremum of $\\int\\partial_v\\phi\\,p$ over smooth compactly supported functions $\\phi$ with values in $[0,1]$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "translation_dual",
+            "file": "VarianceBound/Comparison/SmoothTests.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.4",
+      "label": "Lemma 3.4",
+      "title": "Conditional density given the geodesic",
+      "group": "main",
+      "page": 7,
+      "summary": "Given that the path $\\pi$ is the geodesic, the density of the passage time is at most the translation rate $A_{D_0}(\\pi)$ of the full block $D_0=[0,n)$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "conditional_cap",
+            "file": "VarianceBound/Core/ConditionalDensity.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-3.5",
+      "label": "Proposition 3.5",
+      "title": "A priori bound on translation rates",
+      "group": "apriori",
+      "page": 7,
+      "summary": "The largest translation rate over blocks of length at least $C_0\\log n$, evaluated at the geodesic, has second moment bounded by a constant that depends only on $d$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "apriori_rates",
+            "file": "VarianceBound/Core/Apriori.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-3.6",
+      "label": "Proposition 3.6",
+      "title": "The exceptional geodesics are rare",
+      "group": "finish",
+      "page": 8,
+      "summary": "With $\\delta=c_\\delta/d^2$ and $n$ a large power of two, the probability is at most $n^{-2}$ that the geodesic has full-block rate at least $n^{-\\delta}$ while the rates of all long blocks are at most $n^{\\delta}$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "polynomial_bad_mass",
+            "file": "VarianceBound/Core/ParameterChoices.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.7",
+      "label": "Lemma 3.7",
+      "title": "Reduction to powers of two",
+      "group": "main",
+      "page": 8,
+      "summary": "A density bound for path lengths that are powers of two gives a bound with the same exponent for every $n$. The proof conditions on the weights above the largest dyadic level.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "normalized_density",
+            "file": "VarianceBound/Proof/GeneralDensity.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.1",
+      "label": "Lemma 4.1",
+      "title": "Optimality through excursions",
+      "group": "apriori",
+      "page": 9,
+      "summary": "A path is the unique geodesic if and only if every path that leaves it on exactly one interval of levels has a strictly smaller score.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "excursion_decomposition",
+            "file": "VarianceBound/Fluctuation/Model/ExcursionAux.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.2",
+      "label": "Lemma 4.2",
+      "title": "Near-tie rates are finite and additive",
+      "group": "apriori",
+      "page": 9,
+      "summary": "The rate $\\nu(G)$ at which the gap $G$ of an excursion lies in $(0,h]$ exists as $h\\downarrow0$. For finitely many distinct excursions the rates add.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "gap_rate_exists",
+            "file": "VarianceBound/Core/NearTie.lean"
+          },
+          {
+            "name": "near_tie_union",
+            "file": "VarianceBound/Core/NearTie.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.3",
+      "label": "Lemma 4.3",
+      "title": "Translation rates bound near ties",
+      "group": "apriori",
+      "page": 10,
+      "summary": "The near-tie rates of all excursions whose interval contains the block $D$ add up to at most $A_D$. For excursions that also avoid a disjoint block $E$ the bound is the balanced rate $A^{\\rm bal}_{D,E}$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "balanced_gap_flux",
+            "file": "VarianceBound/Core/Flux.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.4",
+      "label": "Lemma 4.4",
+      "title": "A tail inequality for log-concave densities",
+      "group": "apriori",
+      "page": 10,
+      "summary": "With $\\bar F$ the tail function of a log-concave density $f$, $-\\bar F(x)(\\log f)^{\\prime}(x)\\le f(x)$ wherever $\\log f$ is differentiable.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "survival_log_deriv",
+            "file": "VarianceBound/Core/Survival.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.5",
+      "label": "Lemma 4.5",
+      "title": "Translation rate of a block of weights",
+      "group": "apriori",
+      "page": 10,
+      "summary": "For a block $D$ of $m\\ge2$ levels, $A_D$ is at most the conditional expectation of $2m/\\sum_{i\\in D}\\bar F(w_i)$. The proof integrates by parts along a vector field that raises the weights of the geodesic.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "short_block_rate",
+            "file": "VarianceBound/Core/ShortBlock.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.6",
+      "label": "Lemma 4.6",
+      "title": "Estimate for one path segment",
+      "group": "apriori",
+      "page": 11,
+      "summary": "For $m$ distinct vertices the variables $\\bar F(\\omega_x)$ are i.i.d. uniform, so their sum is small only with probability exponentially small in $m$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "segment_second_moment",
+            "file": "VarianceBound/Core/SegmentTail.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.1",
+      "label": "Lemma 5.1",
+      "title": "Near equality gives a cheap balanced transfer",
+      "group": "balance",
+      "page": 12,
+      "summary": "If $\\bar H$ increases by at most a factor $1+c_H\\eta^2$ from a block $P$ to each of two disjoint subblocks $D$ and $E$, then moving weight from $D$ to $E$ has rate $A^{\\rm bal}_{D,E}\\le\\eta A_P$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "balance",
+            "file": "VarianceBound/Comparison/Balance.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.2",
+      "label": "Lemma 5.2",
+      "title": "Loss of Hellinger distance under projection",
+      "group": "balance",
+      "page": 12,
+      "summary": "The squared Hellinger distance lost by forgetting the finer record is an integral over fibers. It controls the balanced translation where the coarse densities at $y$ and $y+t$ are comparable.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "affinity_loss",
+            "file": "VarianceBound/Comparison/AffinityLoss.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.3",
+      "label": "Lemma 5.3",
+      "title": "The remaining fibers",
+      "group": "balance",
+      "page": 13,
+      "summary": "Fibers whose balanced rate is much larger than the average carry a small part of the total rate. This controls the balanced translation where the coarse density changes a lot.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "fiber_rate_mean",
+            "file": "VarianceBound/Comparison/BalanceAux.lean"
+          },
+          {
+            "name": "fiber_rate_clip",
+            "file": "VarianceBound/Comparison/BalanceAux.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.4",
+      "label": "Lemma 5.4",
+      "title": "Changing a block sum at fixed quantiles",
+      "group": "lift",
+      "page": 14,
+      "summary": "The weights of a block can be parametrized by their sum and by $m-1$ quantile coordinates. Raising the sum by $t$ at fixed quantiles raises every prefix sum and every suffix sum by an amount in $[0,t]$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "lift_bounds",
+            "file": "VarianceBound/Core/Lift.lean"
+          },
+          {
+            "name": "quantile_chart",
+            "file": "VarianceBound/Core/QuantileChartLaw.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.5",
+      "label": "Lemma 5.5",
+      "title": "A lattice inequality for partial sums",
+      "group": "lift",
+      "page": 15,
+      "summary": "The joint density $\\Phi$ of the partial sums of a block satisfies $\\Phi(x\\wedge y)\\Phi(x\\vee y)\\ge\\Phi(x)\\Phi(y)$. The inequality is preserved when a variable is integrated out.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "kernel_mtp_marginal",
+            "file": "VarianceBound/Core/LatticeMarginal.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.6",
+      "label": "Lemma 5.6",
+      "title": "Monotone conditional laws",
+      "group": "lift",
+      "page": 15,
+      "summary": "The conditional law of each partial sum, given the earlier partial sums and the total, is stochastically nondecreasing in the conditioning values.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "cdf_order",
+            "file": "VarianceBound/Core/QuantileChartAux.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.7",
+      "label": "Lemma 5.7",
+      "title": "Long excursions and disjoint buffers",
+      "group": "lift",
+      "page": 16,
+      "summary": "An excursion that leaves the buffer of a block meets the block in a prefix, a suffix or the whole block, so its gap changes by at most the change of the block sum. Blocks with disjoint buffers do not affect one another.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "exterior_gap_lift",
+            "file": "VarianceBound/Core/Lift.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.8",
+      "label": "Lemma 5.8",
+      "title": "The fiber density and the local mass",
+      "group": "lift",
+      "page": 17,
+      "summary": "The ratio of the density of the projected record to the local mass $k_D(s)$ is nondecreasing in the block sum $s$. The maximum along a fiber is then bounded by an average of $\\psi_D^+$, where $\\psi_D=-(\\log k_D)^{\\prime}$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "ratio_monotone",
+            "file": "VarianceBound/Core/FiberRatio.lean"
+          },
+          {
+            "name": "positive_pressure_peak",
+            "file": "VarianceBound/Core/PressureMassAux.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.9",
+      "label": "Lemma 5.9",
+      "title": "A lower bound on the local derivative",
+      "group": "lift",
+      "page": 17,
+      "summary": "If $\\psi_D$ and $\\psi_E$ are close on average, then $\\psi_E$ is at least of order $A_P$ with probability bounded below.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "pressure_mass_test",
+            "file": "VarianceBound/Core/PressureMass.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.10",
+      "label": "Lemma 5.10",
+      "title": "Consequences of a regular scale",
+      "group": "one",
+      "page": 18,
+      "summary": "At a scale where $\\bar H$ hardly increases from $P$ to its dyadic subblocks, balanced rates are at most $\\eta A_P$, and long excursions with an end near the level $o$ have total near-tie rate at most $C\\eta A_P$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "regular_rates",
+            "file": "VarianceBound/Core/RegularScale.lean"
+          },
+          {
+            "name": "exceptional_flux",
+            "file": "VarianceBound/Core/RegularScale.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.11",
+      "label": "Lemma 5.11",
+      "title": "What becomes an equality at the minimal block sum",
+      "group": "one",
+      "page": 19,
+      "summary": "At a point of the closure of the local conditions with minimal block sum, either the gap of an excursion covering the block is zero, or two linearly independent conditions are equalities.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "lower_stop",
+            "file": "VarianceBound/Core/StopRateAux.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.12",
+      "label": "Lemma 5.12",
+      "title": "A transfer rarely stops",
+      "group": "one",
+      "page": 19,
+      "summary": "The probability that the transfer between $D$ and $E$ stops before time $h$ is at most $C\\eta A_P h$ to first order as $h\\downarrow0$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "stop_rate",
+            "file": "VarianceBound/Core/StopRate.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.13",
+      "label": "Lemma 5.13",
+      "title": "The two local derivatives nearly agree",
+      "group": "one",
+      "page": 20,
+      "summary": "The conditional mean of $|\\psi_D-\\psi_E|$ is at most $C\\eta A_P$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "pressure_diff",
+            "file": "VarianceBound/Core/PressureDifference.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.14",
+      "label": "Lemma 5.14",
+      "title": "A transfer nearly preserves the conditional law",
+      "group": "one",
+      "page": 20,
+      "summary": "A transfer of length $t$ changes the conditional law given the geodesic by at most $Ct\\eta A_P$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "small_transfer",
+            "file": "VarianceBound/Core/TransferLaw.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposition-5.15",
+      "label": "Proposition 5.15",
+      "title": "A successful transfer at one scale",
+      "group": "one",
+      "page": 21,
+      "summary": "With probability bounded below, the transfer succeeds up to time $M/A_P$, and along it both local derivatives stay at least $c_1A_P$ and differ by at most $A_P/(32M)$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "productive_pairs",
+            "file": "VarianceBound/Core/ProductivePair.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.16",
+      "label": "Lemma 5.16",
+      "title": "Few irregular scales",
+      "group": "many",
+      "page": 22,
+      "summary": "The logarithm of $\\bar H$ telescopes along nested blocks. If the geodesic satisfies the exceptional condition of Proposition 3.6, the expected number of irregular scales is at most of order $\\eta^{-2}(1+\\delta\\log n)$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "Proved inside `good_scale_count`.",
+        "declarations": [
+          {
+            "name": "good_scale_count",
+            "file": "VarianceBound/Core/GoodScales.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.17",
+      "label": "Lemma 5.17",
+      "title": "Many good scales",
+      "group": "many",
+      "page": 22,
+      "summary": "For a geodesic that satisfies the exceptional condition, the expected number of scales that carry a good pair of blocks is at least a fixed fraction of all scales.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "good_scale_count",
+            "file": "VarianceBound/Core/GoodScales.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.18",
+      "label": "Lemma 5.18",
+      "title": "Minimal failing sets are rare",
+      "group": "many",
+      "page": 23,
+      "summary": "Sets of transfers that fail together while every proper subset succeeds contain, in expectation, at most a small fraction of the scales.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "minimal_failure_count",
+            "file": "VarianceBound/Core/MinimalFailure.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.19",
+      "label": "Lemma 5.19",
+      "title": "Location of the excursion that causes a failure",
+      "group": "many",
+      "page": 23,
+      "summary": "A minimal joint failure is caused by one excursion. Its interval starts within $5m_i$ of $o$ and ends at least $2m_k$ to the right of $o$, where $m_i$ and $m_k$ are the smallest and largest scales involved.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "tying_excursion",
+            "file": "VarianceBound/Core/TyingExcursion.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.20",
+      "label": "Lemma 5.20",
+      "title": "Probability of a failure at a fixed level",
+      "group": "many",
+      "page": 24,
+      "summary": "For a fixed level $o$, the probability of a minimal failure is bounded by the total near-tie rate of the excursions described in Lemma 5.19.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "first_hit_bound",
+            "file": "VarianceBound/Core/FirstHit.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.21",
+      "label": "Lemma 5.21",
+      "title": "Averaging over the level",
+      "group": "many",
+      "page": 24,
+      "summary": "A uniformly random level $o$ is rarely close to an end of a long excursion. A minimal failure with smallest scale $i$ and largest scale $k$ therefore has probability at most of order $2^{-r(k-i)}$, up to a factor that depends on the number of scales involved.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "minimal_set_probability",
+            "file": "VarianceBound/Core/FailureAverage.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.22",
+      "label": "Lemma 5.22",
+      "title": "Counting compulsory vertices",
+      "group": "finish",
+      "page": 25,
+      "summary": "The probability of the exceptional condition is at most a constant times $(n+1)^d2^N\\exp(-c_1c_3MN)$, where $N$ is the number of scales and is of order $\\log n$. The factor $(n+1)^d$ counts the possible vertices.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "bad_path_mass",
+            "file": "VarianceBound/Core/BadPaths.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.23",
+      "label": "Lemma 5.23",
+      "title": "A level with many simultaneous transfers",
+      "group": "finish",
+      "page": 25,
+      "summary": "For each exceptional path there is a level $o$ at which, with probability bounded below, a positive fraction of the scales have transfers that succeed simultaneously.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "surviving_scales",
+            "file": "VarianceBound/Core/SurvivingScales.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.24",
+      "label": "Lemma 5.24",
+      "title": "Using only half of each transfer",
+      "group": "finish",
+      "page": 25,
+      "summary": "When $\\pi$ is compared only with paths through its vertex at level $o$, the block sums to the right of $o$ can be lowered alone. The path stays optimal, and the product density gains a factor $\\exp(c_1M)$ for each scale.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "compulsory_mass_gain",
+            "file": "VarianceBound/Core/CompulsoryVertex.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-6.1",
+      "label": "Corollary 6.1",
+      "title": "Layered graphs",
+      "group": "main",
+      "page": 26,
+      "summary": "The density bound holds on layered graphs of polynomial size and bounded degree, with vertex or edge weights. This includes the time–space lattice with steps $(1,\\pm e_i)$.",
+      "lean": {
+        "status": "none",
+        "scope": "",
+        "declarations": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "lemma-3.4",
+      "to": "theorem-2.1"
+    },
+    {
+      "from": "proposition-3.5",
+      "to": "theorem-2.1"
+    },
+    {
+      "from": "proposition-3.6",
+      "to": "theorem-2.1"
+    },
+    {
+      "from": "lemma-3.7",
+      "to": "theorem-2.1"
+    },
+    {
+      "from": "theorem-2.1",
+      "to": "corollary-2.3"
+    },
+    {
+      "from": "lemma-2.2",
+      "to": "corollary-2.3"
+    },
+    {
+      "from": "corollary-2.3",
+      "to": "remark-2.4",
+      "reason": "The remark interprets Corollary 2.3."
+    },
+    {
+      "from": "lemma-3.1",
+      "to": "lemma-3.2"
+    },
+    {
+      "from": "lemma-3.1",
+      "to": "lemma-3.4"
+    },
+    {
+      "from": "lemma-4.5",
+      "to": "proposition-3.5"
+    },
+    {
+      "from": "lemma-4.6",
+      "to": "proposition-3.5"
+    },
+    {
+      "from": "lemma-5.17",
+      "to": "proposition-3.6",
+      "reason": "The proof of Proposition 3.6 chooses its parameters from Lemma 5.17."
+    },
+    {
+      "from": "lemma-5.18",
+      "to": "proposition-3.6",
+      "reason": "The proof of Proposition 3.6 chooses its parameters from Lemma 5.18."
+    },
+    {
+      "from": "lemma-5.22",
+      "to": "proposition-3.6"
+    },
+    {
+      "from": "lemma-4.2",
+      "to": "lemma-4.3"
+    },
+    {
+      "from": "lemma-3.1",
+      "to": "lemma-4.3",
+      "reason": "The proof of Lemma 4.3 uses Lemma 3.1 without citing it by number."
+    },
+    {
+      "from": "lemma-3.3",
+      "to": "lemma-4.5"
+    },
+    {
+      "from": "lemma-4.4",
+      "to": "lemma-4.5"
+    },
+    {
+      "from": "lemma-3.1",
+      "to": "lemma-5.1"
+    },
+    {
+      "from": "lemma-3.2",
+      "to": "lemma-5.1"
+    },
+    {
+      "from": "lemma-5.2",
+      "to": "lemma-5.1"
+    },
+    {
+      "from": "lemma-5.3",
+      "to": "lemma-5.1"
+    },
+    {
+      "from": "lemma-3.1",
+      "to": "lemma-5.3"
+    },
+    {
+      "from": "lemma-5.6",
+      "to": "lemma-5.4"
+    },
+    {
+      "from": "lemma-5.5",
+      "to": "lemma-5.6"
+    },
+    {
+      "from": "lemma-5.4",
+      "to": "lemma-5.7"
+    },
+    {
+      "from": "lemma-5.7",
+      "to": "lemma-5.8"
+    },
+    {
+      "from": "lemma-3.1",
+      "to": "lemma-5.9"
+    },
+    {
+      "from": "lemma-5.8",
+      "to": "lemma-5.9"
+    },
+    {
+      "from": "lemma-3.2",
+      "to": "lemma-5.10"
+    },
+    {
+      "from": "lemma-4.3",
+      "to": "lemma-5.10"
+    },
+    {
+      "from": "lemma-5.1",
+      "to": "lemma-5.10"
+    },
+    {
+      "from": "lemma-4.2",
+      "to": "lemma-5.12"
+    },
+    {
+      "from": "lemma-5.4",
+      "to": "lemma-5.12"
+    },
+    {
+      "from": "lemma-5.7",
+      "to": "lemma-5.12"
+    },
+    {
+      "from": "lemma-5.10",
+      "to": "lemma-5.12"
+    },
+    {
+      "from": "lemma-5.11",
+      "to": "lemma-5.12"
+    },
+    {
+      "from": "lemma-3.1",
+      "to": "lemma-5.13"
+    },
+    {
+      "from": "lemma-5.10",
+      "to": "lemma-5.13"
+    },
+    {
+      "from": "lemma-5.12",
+      "to": "lemma-5.13"
+    },
+    {
+      "from": "lemma-5.13",
+      "to": "lemma-5.14"
+    },
+    {
+      "from": "lemma-5.9",
+      "to": "proposition-5.15"
+    },
+    {
+      "from": "lemma-5.13",
+      "to": "proposition-5.15"
+    },
+    {
+      "from": "lemma-5.14",
+      "to": "proposition-5.15"
+    },
+    {
+      "from": "lemma-3.2",
+      "to": "lemma-5.16"
+    },
+    {
+      "from": "proposition-5.15",
+      "to": "lemma-5.17"
+    },
+    {
+      "from": "lemma-5.16",
+      "to": "lemma-5.17"
+    },
+    {
+      "from": "lemma-5.21",
+      "to": "lemma-5.18"
+    },
+    {
+      "from": "lemma-5.7",
+      "to": "lemma-5.19"
+    },
+    {
+      "from": "lemma-4.2",
+      "to": "lemma-5.20",
+      "reason": "The proof of Lemma 5.20 uses Lemma 4.2 without citing it by number."
+    },
+    {
+      "from": "lemma-5.4",
+      "to": "lemma-5.20"
+    },
+    {
+      "from": "proposition-5.15",
+      "to": "lemma-5.20"
+    },
+    {
+      "from": "lemma-5.19",
+      "to": "lemma-5.20"
+    },
+    {
+      "from": "lemma-4.3",
+      "to": "lemma-5.21"
+    },
+    {
+      "from": "lemma-5.19",
+      "to": "lemma-5.21"
+    },
+    {
+      "from": "lemma-5.20",
+      "to": "lemma-5.21"
+    },
+    {
+      "from": "lemma-5.23",
+      "to": "lemma-5.22"
+    },
+    {
+      "from": "lemma-5.24",
+      "to": "lemma-5.22"
+    },
+    {
+      "from": "lemma-5.17",
+      "to": "lemma-5.23"
+    },
+    {
+      "from": "lemma-5.18",
+      "to": "lemma-5.23"
+    },
+    {
+      "from": "lemma-4.1",
+      "to": "lemma-5.24"
+    },
+    {
+      "from": "lemma-5.4",
+      "to": "lemma-5.24"
+    },
+    {
+      "from": "lemma-5.7",
+      "to": "lemma-5.24"
+    },
+    {
+      "from": "proposition-5.15",
+      "to": "lemma-5.24"
+    },
+    {
+      "from": "theorem-2.1",
+      "to": "corollary-6.1",
+      "reason": "The proof of Corollary 6.1 repeats the proof of Theorem 2.1 for a layered graph."
+    },
+    {
+      "from": "proposition-3.5",
+      "to": "corollary-6.1",
+      "reason": "The proof of Corollary 6.1 changes the count of path segments in Proposition 3.5."
+    },
+    {
+      "from": "lemma-5.22",
+      "to": "corollary-6.1",
+      "reason": "The proof of Corollary 6.1 changes the vertex count in Lemma 5.22."
+    },
+    {
+      "from": "prekopa",
+      "to": "lemma-3.1",
+      "reason": "The lower bound in Lemma 3.1 uses Prékopa’s theorem."
+    }
+  ],
+  "external_inputs": [
+    {
+      "id": "prekopa",
+      "title": "Prékopa’s theorem on marginals of log-concave functions",
+      "summary": "Marginals of log-concave functions are log-concave. The manuscript cites A. Saumard and J. A. Wellner, Log-concavity and strong log-concavity: a review, Statistics Surveys 8 (2014), Theorem 3.3."
+    }
+  ]
+}

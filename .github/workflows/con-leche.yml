@@ -1,0 +1,38 @@
+name: con-leche
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      LEAN_NUM_THREADS: 2
+    strategy:
+      fail-fast: false
+      matrix:
+        paper: [variance-lower-bound, upper-critical-dimension]
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up proof checks
+        uses: ./.github/actions/setup-proof-check
+
+      - name: Check statements and proofs with con-leche
+        env:
+          PAPER: ${{ matrix.paper }}
+        run: bash scripts/check-con-leche.sh "comparator/$PAPER.json"

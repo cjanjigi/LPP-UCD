@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge.UpperCriticalDimension",
+  "solution_module": "VarianceBound",
+  "theorem_names": [
+    "VarianceBound.GrowthRoughness.density",
+    "VarianceBound.GrowthRoughness.width_bound",
+    "VarianceBound.GrowthRoughness.width_moments",
+    "VarianceBound.GrowthRoughness.growth_width_exists_unique",
+    "VarianceBound.GrowthRoughness.growth",
+    "VarianceBound.GrowthRoughness.stationary_law",
+    "VarianceBound.GrowthRoughness.stationary_width",
+    "VarianceBound.GrowthRoughness.stationary_lower_bound",
+    "VarianceBound.GrowthRoughness.exponents",
+    "VarianceBound.GrowthRoughness.width_bound._proof_2",
+    "VarianceBound.GrowthRoughness.stationary_lower_bound._proof_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

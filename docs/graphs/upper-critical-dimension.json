@@ -1,0 +1,435 @@
+{
+  "slug": "upper-critical-dimension",
+  "title": "Absence of a finite upper critical dimension in directed last-passage percolation",
+  "short_title": "Upper critical dimension",
+  "provenance": "Written by Claude Opus 5.6 and Astra 6.3. It has not been reviewed.",
+  "manuscript": "manuscripts/upper-critical-dimension/kpz-upper-critical-dimension.pdf",
+  "groups": [
+    {
+      "id": "density",
+      "title": "The density bound for heights",
+      "summary": "The density bound of the first manuscript, restated for growth models and applied conditionally on the past."
+    },
+    {
+      "id": "width",
+      "title": "Width and height differences",
+      "summary": "The interface has small width only with small probability."
+    },
+    {
+      "id": "limits",
+      "title": "The flat and the stationary interface",
+      "summary": "The two limits that define the growth and roughness exponents."
+    },
+    {
+      "id": "ucd",
+      "title": "The upper critical dimension",
+      "summary": "Bounds on the exponents, and what they imply under universality."
+    }
+  ],
+  "results": [
+    {
+      "id": "theorem-2.1",
+      "label": "Theorem 2.1",
+      "title": "The width is rarely small",
+      "group": "width",
+      "page": 4,
+      "summary": "On a torus of side $L$ at time $t$, with $s=\\min(t,L)$ and $L\\ge16k$, the width satisfies $\\mathbb P(W_L(t)\\le u)\\le(C_{D,k}\\|f\\|_\\infty\\,u\\,s^{-a_D})^{k-1}$ for every $u>0$ and every integer $k\\ge2$. Here $a_D=c/(D+1)^2$, and the initial profile is arbitrary but independent of the noise.",
+      "lean": {
+        "status": "partial",
+        "scope": "For the step set $\\{0,e_1,\\dots,e_D\\}$.",
+        "declarations": [
+          {
+            "name": "width_bound",
+            "file": "VarianceBound/GrowthRoughness/Frozen/Results/WidthBound.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-2.2",
+      "label": "Corollary 2.2",
+      "title": "Typical size of the width",
+      "group": "width",
+      "page": 4,
+      "summary": "For $L\\ge32$, the mean, every median and the root mean square of $W_L(t)$ are at least $c_D\\|f\\|_\\infty^{-1}\\min(t,L)^{a_D}$.",
+      "lean": {
+        "status": "partial",
+        "scope": "For the step set $\\{0,e_1,\\dots,e_D\\}$. The bounds on the mean and the root mean square assume that these are finite.",
+        "declarations": [
+          {
+            "name": "width_moments",
+            "file": "VarianceBound/GrowthRoughness/Frozen/Results/WidthMoments.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-2.3",
+      "label": "Corollary 2.3",
+      "title": "An almost sure bound",
+      "group": "width",
+      "page": 4,
+      "summary": "Along sequences $L_n\\ge n$ and $t_n\\ge n$, the lower limit of $\\log W^{(n)}/\\log n$ is almost surely at least $a_D$, whatever the joint law of the interfaces.",
+      "lean": {
+        "status": "none",
+        "scope": "",
+        "declarations": []
+      }
+    },
+    {
+      "id": "proposition-2.4",
+      "label": "Proposition 2.4",
+      "title": "Differences of heights",
+      "group": "width",
+      "page": 4,
+      "summary": "Height differences between two sites, or between two times, are rarely small. The bounds have the exponent $a_D$ in the distance or in the time difference, up to the age $t$ of the interface.",
+      "lean": {
+        "status": "none",
+        "scope": "",
+        "declarations": []
+      }
+    },
+    {
+      "id": "theorem-2.5",
+      "label": "Theorem 2.5",
+      "title": "Growth from a flat interface",
+      "group": "limits",
+      "page": 4,
+      "summary": "As $L\\to\\infty$ at fixed $t$, the mean squared width converges to the variance of the height at one site. The limiting width $w(t)$ is at least $c_D\\|f\\|_\\infty^{-1}t^{a_D}$.",
+      "lean": {
+        "status": "partial",
+        "scope": "For the step set $\\{0,e_1,\\dots,e_D\\}$.",
+        "declarations": [
+          {
+            "name": "growth_width_exists_unique",
+            "file": "VarianceBound/GrowthRoughness/Frozen/Results/GrowthWidthExistsUnique.lean"
+          },
+          {
+            "name": "growth",
+            "file": "VarianceBound/GrowthRoughness/Frozen/Results/Growth.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "theorem-2.6",
+      "label": "Theorem 2.6",
+      "title": "The stationary interface",
+      "group": "limits",
+      "page": 5,
+      "summary": "On a torus, the profile modulo constants has a unique invariant law, and the chain converges to it in total variation. For $L\\ge32$, the root mean square width in the stationary state is at least $c_D\\|f\\|_\\infty^{-1}L^{a_D}$.",
+      "lean": {
+        "status": "partial",
+        "scope": "For the step set $\\{0,e_1,\\dots,e_D\\}$.",
+        "declarations": [
+          {
+            "name": "stationary_law",
+            "file": "VarianceBound/GrowthRoughness/Frozen/Results/StationaryLaw.lean"
+          },
+          {
+            "name": "stationary_width",
+            "file": "VarianceBound/GrowthRoughness/Frozen/Results/StationaryWidth.lean"
+          },
+          {
+            "name": "stationary_lower_bound",
+            "file": "VarianceBound/GrowthRoughness/Frozen/Results/StationaryLowerBound.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "corollary-2.7",
+      "label": "Corollary 2.7",
+      "title": "Bounds on the exponents",
+      "group": "ucd",
+      "page": 5,
+      "summary": "The lower growth exponent and the lower roughness exponent are both at least $a_D=c/(D+1)^2$, for every substrate dimension $D\\ge1$.",
+      "lean": {
+        "status": "partial",
+        "scope": "For the step set $\\{0,e_1,\\dots,e_D\\}$.",
+        "declarations": [
+          {
+            "name": "exponents",
+            "file": "VarianceBound/GrowthRoughness/Frozen/Results/Exponents.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "assumption-2.8",
+      "label": "Assumption 2.8",
+      "title": "KPZ universality",
+      "group": "ucd",
+      "page": 5,
+      "summary": "All models of the strong-coupling KPZ class with a $D$-dimensional substrate share the same exponents, and in each dimension the class contains one of the models considered here. This is a conjecture.",
+      "lean": {
+        "status": "assumption",
+        "scope": "This is a conjecture. Corollary 2.9 takes it as a hypothesis.",
+        "declarations": []
+      }
+    },
+    {
+      "id": "corollary-2.9",
+      "label": "Corollary 2.9",
+      "title": "The KPZ class, assuming universality",
+      "group": "ucd",
+      "page": 6,
+      "summary": "If Assumption 2.8 holds, the exponents of the strong-coupling KPZ class are at least $a_D$ in every dimension, so the class has no finite upper critical dimension.",
+      "lean": {
+        "status": "none",
+        "scope": "",
+        "declarations": []
+      }
+    },
+    {
+      "id": "remark-2.10",
+      "label": "Remark 2.10",
+      "title": "The two restrictions in the assumption",
+      "group": "ucd",
+      "page": 6,
+      "summary": "Universality is assumed only at strong coupling, since directed polymers have a weak disorder phase in high dimensions. It is also assumed only for suitable noise, since simulations have reported exponents that depend on the noise.",
+      "lean": {
+        "status": "remark",
+        "scope": "",
+        "declarations": []
+      }
+    },
+    {
+      "id": "remark-2.11",
+      "label": "Remark 2.11",
+      "title": "Behavior of the bound in high dimensions",
+      "group": "ucd",
+      "page": 6,
+      "summary": "The bound $a_D$ tends to zero as $D\\to\\infty$. The results also hold for minimal path weights, by a change of sign.",
+      "lean": {
+        "status": "remark",
+        "scope": "",
+        "declarations": []
+      }
+    },
+    {
+      "id": "theorem-3.1",
+      "label": "Theorem 3.1",
+      "title": "Density bound for one height",
+      "group": "density",
+      "page": 6,
+      "summary": "The height after $m$ steps from a deterministic profile has a density at most $C_D\\|f\\|_\\infty m^{-a_D}$, uniformly over the profile. This is deduced from Theorem 2.1 and Corollary 6.1 of the first manuscript.",
+      "lean": {
+        "status": "partial",
+        "scope": "For the step set $\\{0,e_1,\\dots,e_D\\}$.",
+        "declarations": [
+          {
+            "name": "density",
+            "file": "VarianceBound/GrowthRoughness/Frozen/Results/Density.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.2",
+      "label": "Lemma 3.2",
+      "title": "Heights conditionally on the past",
+      "group": "density",
+      "page": 7,
+      "summary": "Given everything up to time $t-m$, each height at time $t$ satisfies the density bound for $m$ steps. Heights at sites with disjoint backward cones are conditionally independent.",
+      "lean": {
+        "status": "lemma",
+        "scope": "For the step set $\\{0,e_1,\\dots,e_D\\}$.",
+        "declarations": [
+          {
+            "name": "conditional_height_laws",
+            "file": "VarianceBound/GrowthRoughness/Proofs/ConditionalHeights.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-3.3",
+      "label": "Lemma 3.3",
+      "title": "A bounded density forces a large second moment",
+      "group": "density",
+      "page": 7,
+      "summary": "If $X$ has a density at most $\\kappa$, then $\\mathbb E[(X-v)^2]\\ge1/(12\\kappa^2)$ for every $v$. Subtracting an independent variable preserves the bound on the density.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "bounded_density_bounds",
+            "file": "VarianceBound/GrowthRoughness/Proofs/DensityBounds.lean"
+          },
+          {
+            "name": "hasDensityBound_sub",
+            "file": "VarianceBound/GrowthRoughness/Proofs/DifferenceDensity.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-4.1",
+      "label": "Lemma 4.1",
+      "title": "Sampling sites from a narrow interface",
+      "group": "width",
+      "page": 8,
+      "summary": "If a profile has width at most $u$, then $k$ random sites are far apart and have heights within $4u$ of the first one with probability at least $2^{-k}$.",
+      "lean": {
+        "status": "lemma",
+        "scope": "",
+        "declarations": [
+          {
+            "name": "sample_far_close",
+            "file": "VarianceBound/GrowthRoughness/Proofs/SampleSites.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.1",
+      "label": "Lemma 5.1",
+      "title": "An event that erases the initial profile",
+      "group": "limits",
+      "page": 9,
+      "summary": "With positive probability, one noise variable is so large that every geodesic passes through its location. The later profile, up to a constant, then does not depend on the initial one.",
+      "lean": {
+        "status": "lemma",
+        "scope": "For the step set $\\{0,e_1,\\dots,e_D\\}$.",
+        "declarations": [
+          {
+            "name": "exists_reset_event",
+            "file": "VarianceBound/GrowthRoughness/Proofs/ResetEvent.lean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma-5.2",
+      "label": "Lemma 5.2",
+      "title": "Oscillation of the profile",
+      "group": "limits",
+      "page": 10,
+      "summary": "After $D(L-1)$ steps on a torus, the oscillation of the profile is bounded by the total oscillation of the noise in the last $D(L-1)$ steps.",
+      "lean": {
+        "status": "lemma",
+        "scope": "For the step set $\\{0,e_1,\\dots,e_D\\}$.",
+        "declarations": [
+          {
+            "name": "deterministicWidth_le_noiseRange",
+            "file": "VarianceBound/GrowthRoughness/Proofs/SpanBound.lean"
+          }
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "lemma-3.2",
+      "to": "theorem-2.1"
+    },
+    {
+      "from": "lemma-4.1",
+      "to": "theorem-2.1"
+    },
+    {
+      "from": "theorem-2.1",
+      "to": "corollary-2.2"
+    },
+    {
+      "from": "theorem-2.1",
+      "to": "corollary-2.3"
+    },
+    {
+      "from": "lemma-3.2",
+      "to": "proposition-2.4"
+    },
+    {
+      "from": "lemma-3.3",
+      "to": "proposition-2.4"
+    },
+    {
+      "from": "corollary-2.2",
+      "to": "theorem-2.5"
+    },
+    {
+      "from": "theorem-3.1",
+      "to": "theorem-2.5"
+    },
+    {
+      "from": "lemma-3.3",
+      "to": "theorem-2.5"
+    },
+    {
+      "from": "corollary-2.2",
+      "to": "theorem-2.6"
+    },
+    {
+      "from": "lemma-5.1",
+      "to": "theorem-2.6"
+    },
+    {
+      "from": "lemma-5.2",
+      "to": "theorem-2.6"
+    },
+    {
+      "from": "theorem-2.5",
+      "to": "corollary-2.7"
+    },
+    {
+      "from": "theorem-2.6",
+      "to": "corollary-2.7"
+    },
+    {
+      "from": "corollary-2.7",
+      "to": "corollary-2.9"
+    },
+    {
+      "from": "assumption-2.8",
+      "to": "corollary-2.9",
+      "reason": "Corollary 2.9 is conditional on Assumption 2.8."
+    },
+    {
+      "from": "theorem-3.1",
+      "to": "lemma-3.2"
+    },
+    {
+      "from": "corollary-2.7",
+      "to": "remark-2.10",
+      "reason": "The remark discusses the scope of Corollary 2.7."
+    },
+    {
+      "from": "assumption-2.8",
+      "to": "remark-2.10",
+      "reason": "The remark discusses the two restrictions in Assumption 2.8."
+    },
+    {
+      "from": "corollary-2.7",
+      "to": "remark-2.11",
+      "reason": "The remark interprets the bounds in Corollary 2.7."
+    },
+    {
+      "from": "variance-theorem-2.1",
+      "to": "theorem-3.1",
+      "reason": "Gives the bound for the steps $0,e_1,\\dots,e_D$."
+    },
+    {
+      "from": "variance-corollary-6.1",
+      "to": "theorem-3.1",
+      "reason": "Gives the bound for the steps $0,\\pm e_1,\\dots,\\pm e_D$."
+    }
+  ],
+  "external_inputs": [
+    {
+      "id": "variance-theorem-2.1",
+      "title": "Theorem 2.1 of the first manuscript",
+      "summary": "Density bound for passage times with a terminal reward.",
+      "map": "variance-lower-bound",
+      "result": "theorem-2.1"
+    },
+    {
+      "id": "variance-corollary-6.1",
+      "title": "Corollary 6.1 of the first manuscript",
+      "summary": "Density bound on layered graphs. An appendix reviews its proof for the steps used here.",
+      "map": "variance-lower-bound",
+      "result": "corollary-6.1"
+    }
+  ]
+}

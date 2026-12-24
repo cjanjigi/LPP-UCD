@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge.VarianceLowerBound",
+  "solution_module": "VarianceBound",
+  "theorem_names": [
+    "VarianceBound.Fluctuation.lc",
+    "VarianceBound.Fluctuation.dens_var",
+    "VarianceBound.Fluctuation.lcvar",
+    "VarianceBound.Fluctuation.Vertex.zero_le",
+    "VarianceBound.Fluctuation.Path.level_eq",
+    "VarianceBound.Fluctuation.density_cap_pos",
+    "VarianceBound.Fluctuation.integrable_centered_power",
+    "VarianceBound.Fluctuation.density_norm_pos_finite",
+    "VarianceBound.Fluctuation.F_measurable_memLp",
+    "VarianceBound.Fluctuation.Gz_measurable_memLp",
+    "VarianceBound.Fluctuation.bound_const_pos",
+    "VarianceBound.Fluctuation.variance_Gz_pos"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
