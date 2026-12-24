@@ -3,11 +3,13 @@
 [![Lean kernel](https://github.com/cjanjigi/LPP-UCD/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/cjanjigi/LPP-UCD/actions/workflows/lean.yml)
 [![con-leche](https://github.com/cjanjigi/LPP-UCD/actions/workflows/con-leche.yml/badge.svg?branch=main&event=push)](https://github.com/cjanjigi/LPP-UCD/actions/workflows/con-leche.yml)
 
-This project is part of a collaborative effort to understand higher-dimensional KPZ theory. In directed last-passage percolation with i.i.d. weights having a log-concave density, the passage-time variance grows at least as a power of the path length, with an exponent proportional to $`1/d^2`$ in dimension $`d`$. This rules out a finite upper critical dimension in the sense of a vanishing passage-time fluctuation exponent. A follow-up note establishes the corresponding result for the spatial roughness exponent. The argument can also be used to bound other exponents.
+This project is part of a collaborative effort to understand higher-dimensional KPZ theory. In directed last-passage percolation with i.i.d. weights having a log-concave density, the passage-time variance grows at least as a power of the path length, with exponent $`2c/d^2`$ for an absolute constant $`c>0`$ in every dimension $`d\ge2`$. Wherever the passage-time fluctuation exponent exists, this lower bound rules out its vanishing. A follow-up note gives positive lower bounds on the growth and spatial roughness exponents for two related growth models.
 
 The manuscripts present the arguments in a simple but nontrivial setting to make the main ideas easier to follow. Both manuscripts were written by AI, and the proofs have yet to receive careful human review. The main results are formalized in Lean within the [scope](#lean) stated below.
 
-We invite anyone interested to work through the proofs with us, help write an account that reflects our shared understanding, and develop follow-up projects together.
+I invite anyone interested to help understand the proofs, write them up in a way that reflects what the community learns, and develop follow-up projects together.
+
+To take part, e-mail [cjanjigi@purdue.edu](mailto:cjanjigi@purdue.edu).
 
 | Manuscript | Written by | |
 | :--- | :--- | :--- |
@@ -30,7 +32,7 @@ where the maximum is over up-right paths $`\pi_0=0,\pi_1,\dots,\pi_n=z`$.
 \textup{Var}\,L_{0,z}\ \ge\ \frac{n^{2c/d^2}}{12\,C_d^2\,\lVert f\rVert_\infty^2}.
 ```
 
-The density bound also holds with an arbitrary deterministic reward at the endpoint.
+Both bounds also hold when maximizing over paths with a deterministic reward that depends on the endpoint. The reward may be $`-\infty`$ at some endpoints and must be finite somewhere.
 
 ## Upper critical dimension
 
@@ -56,9 +58,9 @@ and let $`W_L(t)`$ be the spatial standard deviation of $`h_t`$. Let $`c\in(0,1]
 \liminf_{L\to\infty}\frac{\log W_{\textup{sat}}(L)}{\log L}\ge a_D>0.
 ```
 
-So for these models neither the growth exponent nor the roughness exponent vanishes in any finite dimension.
+These lower bounds hold in every finite dimension for the two step sets above. When the logarithmic ratios converge, their limits give the growth and roughness exponents.
 
-**Corollary 2.9.** The same bounds hold for the exponents of the strong-coupling KPZ class if KPZ universality, stated as Assumption 2.8, holds.
+**Corollary 2.9.** Under the universality assumption in the paper, which includes a model of the form above in the strong-coupling KPZ class in each dimension, the same bounds hold for the class's growth and roughness exponents.
 
 ## Lean
 
@@ -74,15 +76,15 @@ So for these models neither the growth exponent nor the roughness exponent vanis
 | | Corollary 2.7 | [`exponents`](VarianceBound/GrowthRoughness/Frozen/Results/Exponents.lean) |
 | | Theorem 3.1 | [`density`](VarianceBound/GrowthRoughness/Frozen/Results/Density.lean) |
 
-The results on the upper critical dimension are formalized for the step set $`\{0,e_1,\dots,e_D\}`$ only.
+The results on the upper critical dimension are formalized for the step set $`\{0,e_1,\dots,e_D\}`$ only. The Lean statements use finite moments for the moment bound in Lemma 2.2 and the mean and root-mean-square bounds in Corollary 2.2.
 
 Not formalized: Corollary 6.1 of the first manuscript, and Corollary 2.3, Proposition 2.4 and Corollary 2.9 of the second.
 
-The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`. The statements are collected in [`Challenge`](Challenge). Those of the first manuscript are written from Mathlib alone, and those of the second import their definitions from the library.
+The comparator configurations permit only `propext`, `Classical.choice` and `Quot.sound` in the checked proofs. The files in [`Challenge`](Challenge) supply the statements for comparison. Those of the first manuscript are written from Mathlib alone, and those of the second import their definitions from the library.
 
 The Lean kernel workflow builds and replays the default library with `lake check`. The con-leche workflow checks both sets of challenge statements and their proof dependencies with Lean's comparator and the bundled con-leche checker. The pinned toolchain is Lean 4.38.0-rc2.
 
-These commands run the same checks locally on Linux with bubblewrap and jq, or on macOS with jq.
+These commands run the same checks locally with Elan and jq. On Linux, Lake also requires bubblewrap with a working sandbox.
 
 ```sh
 lake exe cache get
