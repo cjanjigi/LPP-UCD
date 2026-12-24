@@ -28,17 +28,6 @@ public import VarianceBound.GrowthRoughness.Frozen.Results.IsMomentConstant
 
 @[expose] public section
 
-/-!
-# Statements: the upper critical dimension
-
-The main theorems of `manuscripts/upper-critical-dimension` for the step set
-{0, e₁, …, e_D}: Theorem 3.1 (`density`), Theorem 2.1 (`width_bound`), Corollary 2.2
-(`width_moments`), Theorem 2.5 (`growth_width_exists_unique`, `growth`), Theorem 2.6
-(`stationary_law`, `stationary_width`, `stationary_lower_bound`) and Corollary 2.7
-(`exponents`). The definitions are imported from the library.
-`lake comparator` checks that `VarianceBound` proves these statements.
--/
-
 open MeasureTheory ProbabilityTheory Filter
 open scoped ENNReal NNReal Topology
 
@@ -48,14 +37,36 @@ open VarianceBound.Fluctuation
 
 universe u
 
-/-- The absolute exponent numerator c and dimension-dependent finite cap constant C_D
-of `thm:density` for A₊. -/
+/-!
+# Absence of a finite upper critical dimension
+
+In spatial dimension `D ≥ 1`, the sites are ℤᴰ or the torus (ℤ/Lℤ)ᴰ.
+The step set `Aplus` is {0, e₁, …, e_D}. The height recursion `height` adds
+the fresh noise ηₜ(x) to the maximum of hₜ(x + a) over these steps. The noise
+is i.i.d. over time and space with common log-concave density `f`.
+
+On the torus, `widthAt` is W_L(t), the spatial standard deviation of hₜ.
+The width depends only on the profile modulo additive constants.
+`CenteredProfile` uses the representative with height zero at the origin.
+
+The exponent `aD c hc D` is c/(D + 1)². The density norm appearing below
+is the Lebesgue essential supremum ‖f‖∞. The comparison checks these
+statements against the checked declarations in `VarianceBound`.
+The formulas and proofs are collected in `VarianceBound.MainTheorems`.
+-/
+
+/-- Theorem 3.1. A single c ∈ (0, 1] works in every dimension. For each D,
+`IsDensityConstant` gives a C_D ≥ 1 such that the density of the m-step
+passage height, with any real-valued deterministic endpoint reward, is bounded by
+C_D ‖f‖∞ `m^(-a_D)`. On the torus the bound applies up to m = L. -/
 theorem density :
     ∃ (c : ℝ) (hc : c ∈ Set.Ioc (0 : ℝ) 1),
       ∀ D : ℕ+, ∃ C : ℝ≥0, IsDensityConstant.{u} c hc D C := by
   sorry
 
-/-- The small-width bound `thm:width` for A₊, uniformly over independent initial profiles. -/
+/-- Theorem 2.1. The probability that W_L(t) is at most ε is bounded by
+(C_Dk ‖f‖∞ ε `min(t, L)^(-a_D)`)^(k − 1), uniformly over initial profiles
+independent of the entire noise field. -/
 theorem width_bound (c : ℝ) (hc : c ∈ Set.Ioc (0 : ℝ) 1)
     (_hDensity : ∀ D : ℕ+, ∃ C : ℝ≥0, IsDensityConstant.{u} c hc D C) (D : ℕ+) (k : ℕ) (hk : 2 ≤ k) :
     ∃ (Cdk : ℝ≥0) (hCdk : 0 < Cdk),
@@ -72,22 +83,25 @@ theorem width_bound (c : ℝ) (hc : c ∈ Set.Ioc (0 : ℝ) 1)
               (le_min ht (by omega)) u hu := by
   sorry
 
-/-- There is a positive c_D depending only on D for the width lower bounds of
-`cor:moments`, with a separate finiteness premise for each. -/
+/-- Corollary 2.2. For L ≥ 32 and t ≥ 1, with an initial profile independent
+of the noise, the median, mean and root mean square of W_L(t) are at least c_D `min(t, L)^a_D`/‖f‖∞. The mean and root mean square
+bounds assume the corresponding moments are finite. -/
 theorem width_moments (c : ℝ) (hc : c ∈ Set.Ioc (0 : ℝ) 1)
     (_hDensity : ∀ D : ℕ+, ∃ C : ℝ≥0, IsDensityConstant.{u} c hc D C) (D : ℕ+) :
     ∃ (cD : ℝ) (hcD : 0 < cD), IsMomentConstant.{u} c hc D cD hcD := by
   sorry
 
-/-- For fixed positive t, `wt` defines w(t) as the unique nonnegative square root of
-the limiting expected squared width from flat initial profiles. -/
+/-- Theorem 2.5. With flat initial height, the expected squared width at
+fixed positive time converges as L → ∞. The unique nonnegative square
+root of this limit is w(t), as specified by `IsGrowthWidth`. -/
 theorem growth_width_exists_unique (D : ℕ+) (f : ℝ → ℝ) (hf : LogConcaveDensity f)
     (t : ℕ) (ht : 1 ≤ t) :
     ∃! w : ℝ, IsGrowthWidth D f hf t ht w := by
   sorry
 
-/-- In `thm:growth`, the flat-profile limit is the one-site height variance on ℤ^D,
-and w(t) satisfies the lower bound with the c_D of `cor:moments`. -/
+/-- Theorem 2.5. The square of w(t) is the variance of the height at the origin
+in the flat infinite-lattice process. The moment constant c_D also gives
+the lower bound c_D `t^a_D`/‖f‖∞ for w(t). -/
 theorem growth (c : ℝ) (hc : c ∈ Set.Ioc (0 : ℝ) 1)
     (_hDensity : ∀ D : ℕ+, ∃ C : ℝ≥0, IsDensityConstant.{u} c hc D C) (D : ℕ+)
     (cD : ℝ) (hcD : 0 < cD) (_hMoment : IsMomentConstant.{u} c hc D cD hcD)
@@ -99,8 +113,9 @@ theorem growth (c : ℝ) (hc : c ∈ Set.Ioc (0 : ℝ) 1)
       w ^ 2 = variance X P ∧ widthLowerBound c hc D cD hcD f hf t ht ≤ w := by
   sorry
 
-/-- In `thm:stat(a)`, μ_L is the unique invariant probability law and attracts the
-time-t profile law from every initial law in total variation. -/
+/-- Theorem 2.6(a). The profile chain has a unique stationary probability
+law μ. From every starting law ν, its time-t law converges to μ in
+total variation. -/
 theorem stationary_law (D : ℕ+) (L : TorusSize) (f : ℝ → ℝ) (hf : LogConcaveDensity f) :
     (∃! μ : ProbabilityMeasure (CenteredProfile D L), IsStationary f hf μ) ∧
     (∀ μ : ProbabilityMeasure (CenteredProfile D L), IsStationary f hf μ →
@@ -108,8 +123,9 @@ theorem stationary_law (D : ℕ+) (L : TorusSize) (f : ℝ → ℝ) (hf : LogCon
         Tendsto (fun t => tvDist (lawAt f hf ν t).val μ.val) atTop (𝓝 0)) := by
   sorry
 
-/-- The saturation moment under μ_L is finite and is the limit of the expected squared
-width from each deterministic initial profile, as in `thm:stat(b)`. -/
+/-- Theorem 2.6(b). The stationary mean squared width is finite and equals
+the large-time limit of the expected squared width from each deterministic
+initial profile g. Its square root is `saturationWidth`. -/
 theorem stationary_width (D : ℕ+) (L : TorusSize) (f : ℝ → ℝ) (hf : LogConcaveDensity f)
     (μ : ProbabilityMeasure (CenteredProfile D L)) (hμ : IsStationary f hf μ) :
     ∃ hfin : Integrable (profileWidthSq (D := D) (L := L)) μ.val,
@@ -120,7 +136,8 @@ theorem stationary_width (D : ℕ+) (L : TorusSize) (f : ℝ → ℝ) (hf : LogC
             atTop (𝓝 (saturationWidth μ hμ hfin ^ 2)) := by
   sorry
 
-/-- The `thm:stat(c)` lower bound on W̃_sat(L), with the c_D of `cor:moments`. -/
+/-- Theorem 2.6(c). For L ≥ 32, the stationary root mean squared width is
+at least c_D `L^a_D`/‖f‖∞, with the same moment constant c_D. -/
 theorem stationary_lower_bound (c : ℝ) (hc : c ∈ Set.Ioc (0 : ℝ) 1)
     (_hDensity : ∀ D : ℕ+, ∃ C : ℝ≥0, IsDensityConstant.{u} c hc D C) (D : ℕ+)
     (cD : ℝ) (hcD : 0 < cD) (_hMoment : IsMomentConstant.{u} c hc D cD hcD)
@@ -131,8 +148,11 @@ theorem stationary_lower_bound (c : ℝ) (hc : c ∈ Set.Ioc (0 : ℝ) 1)
         saturationWidth μ hμ hfin := by
   sorry
 
-/-- Both extended-real lower exponents in `cor:exps` are bounded below by a_D > 0,
-over t ≥ 2 and L ≥ 32. -/
+/-- Corollary 2.7. The lower growth and roughness exponents are the extended-real
+liminfs of log w(t)/log t and log W_sat(L)/log L. Here w is the family of
+flat-profile growth widths, and each μ L is a stationary profile law.
+Both widths are positive on the indicated index sets, and both exponents
+are at least a_D > 0. -/
 theorem exponents (c : ℝ) (hc : c ∈ Set.Ioc (0 : ℝ) 1)
     (_hDensity : ∀ D : ℕ+, ∃ C : ℝ≥0, IsDensityConstant.{u} c hc D C) (D : ℕ+)
     (f : ℝ → ℝ) (hf : LogConcaveDensity f)

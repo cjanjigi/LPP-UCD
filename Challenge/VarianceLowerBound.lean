@@ -7,10 +7,19 @@ public import Mathlib
 /-!
 # Statements: variance lower bounds for passage times
 
-The definitions and the three main theorems of `manuscripts/variance-lower-bound`,
-stated from Mathlib alone. The theorems `lc`, `dens_var` and `lcvar` are Theorem 2.1,
-Lemma 2.2 and Corollary 2.3. The other theorems below are facts that the definitions
-and statements use. `lake comparator` checks that `VarianceBound` proves all of them.
+This file states the results for up-right paths in ℕᵈ with i.i.d. real vertex weights.
+An n-step path collects the weight at its start and at each intermediate vertex.
+Its terminal vertex contributes only the deterministic reward, when one is specified.
+
+- `Gz ω z` is the maximum path weight from 0 to z.
+- `F ω b hb` is the maximum over all endpoints at level n, with reward b.
+  A reward of `⊥` excludes that endpoint, and `hb` says at least one endpoint is allowed.
+- `densityNorm (ENNReal.ofReal ∘ f)` is the Lebesgue essential supremum ‖f‖∞.
+
+The three paper statements are Lemma 2.2 (`dens_var`), Theorem 2.1 (`lc`), and
+Corollary 2.3 (`lcvar`). For the formulas together with the checked proofs,
+see `VarianceBound.MainTheorems`. The auxiliary statements record the measurability,
+moment, and positivity facts used by the comparator.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set
@@ -151,9 +160,9 @@ noncomputable def momentInf {Ω : Type*} [_mΩ : MeasurableSpace Ω] (P : Measur
     (hXq : MemLp X (ENNReal.ofReal q) P) : ℝ :=
   ⨅ a : ℝ, centeredMoment P X hX q a hq (integrable_centered_power hq hXq a)
 
-/-- The interval mass, real moment, and ordinary variance bounds of `lm:dens-var`,
-with the L^q and L² premises. Mass one supplies the positivity of κ used in
-the two lower bounds. -/
+/-- Lemma 2.2. A density bounded by κ bounds the mass of every interval of
+radius s by 2κs. The same cap gives lower bounds on centered absolute moments
+and on the variance. The real-valued moment bounds use finite moments. -/
 theorem dens_var {Ω : Type*} [_mΩ : MeasurableSpace Ω] (P : Measure Ω) [_hP : IsProbabilityMeasure P]
     (X : (_a : Ω) → ℝ) (κ : ℝ≥0) (hX : HasDensityBound P X κ) :
     let hκ : (0 : ℝ) < κ := NNReal.coe_pos.mpr (ENNReal.coe_pos.mp (density_cap_pos hX))
@@ -228,14 +237,18 @@ theorem variance_Gz_pos (c : ℝ) {d : ℕ} (hd : 2 ≤ d) {C : ℝ≥0}
     0 < variance (Gz ω z.val) P := by
   sorry
 
-/-- The polynomial upper bound of `thm:lc` on the density of F. -/
+/-- Theorem 2.1. One absolute c works in every dimension. The constant C
+depends on d and is uniform over the common density, path length, and reward.
+The density of F has essential supremum at most `C * ‖f‖∞ * n^(-c/d²)`. -/
 theorem lc :
     ∃ c : ℝ, 0 < c ∧ ∀ (d : ℕ) (hd : 2 ≤ d), ∃ C : ℝ≥0, DensityBound.{u} c d hd C := by
   sorry
 
-/-- The two variance bounds, the uniform interval-mass bound, and the two asymptotic
-conclusions of `cor:lcvar`, with the constants from `thm:lc`. Square integrability follows from the common
-log-concave law. -/
+/-- Corollary 2.3. Using the constants from the density bound, the variance grows
+at least `n^(2c/d²) / (12 * C² * ‖f‖∞²)`, both at a fixed endpoint and with
+a terminal reward.
+The remaining clauses give an interval mass bound and its consequences along
+arbitrary sequences of endpoints at level n. -/
 theorem lcvar (c : ℝ) (hc : 0 < c) (d : ℕ) (hd : 2 ≤ d) (C : ℝ≥0)
     (hC : DensityBound.{u} c d hd C)
     {Ω : Type u} [_mΩ : MeasurableSpace Ω] (P : Measure Ω) [_hP : IsProbabilityMeasure P]

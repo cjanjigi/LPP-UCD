@@ -18,13 +18,13 @@ To take part, e-mail [cjanjigi@purdue.edu](mailto:cjanjigi@purdue.edu).
 
 ## Variance lower bound
 
-Let $`d\ge2`$ and let $`(\omega_x)_{x\in\mathbb{Z}_{\ge0}^d}`$ be i.i.d. with a log-concave density $`f`$. For $`z\in\mathbb{Z}_{\ge0}^d`$ let $`n=z_1+\dots+z_d`$ and
+In dimension $`d\ge2`$, assign independent real weights $`\omega_x`$ to the vertices $`x\in\mathbb{Z}_{\ge0}^d`$, all with the same log-concave density $`f`$. Write $`\lVert f\rVert_\infty`$ for the essential supremum of this density. For an endpoint $`z=(z_1,\dots,z_d)`$ in this lattice, its level is $`n=z_1+\dots+z_d`$. The passage time from the origin to $`z`$ is
 
 ```math
 L_{0,z}=\max_{\pi}\sum_{j=0}^{n-1}\omega_{\pi_j},
 ```
 
-where the maximum is over up-right paths $`\pi_0=0,\pi_1,\dots,\pi_n=z`$.
+where the maximum is over paths $`\pi_0=0,\pi_1,\dots,\pi_n=z`$ that increase one coordinate by one at each step. The sum scores the vertices before the endpoint.
 
 **Theorem 2.1 and Corollary 2.3.** There are an absolute constant $`c>0`$ and constants $`C_d<\infty`$ such that, for all such $`f`$ and all $`z`$ with $`n\ge1`$, the density of $`L_{0,z}`$ is at most $`C_d\lVert f\rVert_\infty n^{-c/d^2}`$, and
 
@@ -32,25 +32,33 @@ where the maximum is over up-right paths $`\pi_0=0,\pi_1,\dots,\pi_n=z`$.
 \textup{Var}\,L_{0,z}\ \ge\ \frac{n^{2c/d^2}}{12\,C_d^2\,\lVert f\rVert_\infty^2}.
 ```
 
-Both bounds also hold when maximizing over paths with a deterministic reward that depends on the endpoint. The reward may be $`-\infty`$ at some endpoints and must be finite somewhere.
+Both bounds also hold when maximizing over all $`n`$-step paths from the origin and adding a deterministic reward $`b(\pi_n)`$ to the weight sum of each path. The reward may be $`-\infty`$ at some endpoints and must be finite for at least one endpoint at level $`n`$.
 
 ## Upper critical dimension
 
-Let $`D\ge1`$, let $`A`$ be $`\{0,e_1,\dots,e_D\}`$ or $`\{0,\pm e_1,\dots,\pm e_D\}`$, and let $`\eta_t(x)`$ be i.i.d. with a log-concave density $`f`$. On the torus $`(\mathbb{Z}/L\mathbb{Z})^D`$ let
+Let $`\Lambda_L=(\mathbb{Z}/L\mathbb{Z})^D`$ be the torus of side length $`L\ge2`$ in dimension $`D\ge1`$. The step set $`A`$ is either $`\{0,e_1,\dots,e_D\}`$ or $`\{0,\pm e_1,\dots,\pm e_D\}`$, where $`e_i`$ is the unit step in coordinate $`i`$. The noise variables $`\eta_t(x)`$ are independent over sites $`x`$ and integer times $`t\ge0`$, with common log-concave density $`f`$. From an initial height profile $`h_0`$, the height $`h_t(x)`$ at site $`x`$ and time $`t`$ evolves by
 
 ```math
 h_{t+1}(x)=\eta_t(x)+\max_{a\in A}h_t(x+a),
 ```
 
-and let $`W_L(t)`$ be the spatial standard deviation of $`h_t`$. Let $`c\in(0,1]`$ be an absolute constant and $`a_D=c/(D+1)^2`$.
+The interface width $`W_L(t)`$ measures how much the heights at time $`t`$ vary across the $`L^D`$ sites. It is their spatial standard deviation, with $`\bar h_t`$ the spatial mean.
 
-**Theorem 2.1.** For each $`D\ge1`$ and $`k\ge2`$ there is $`C_{D,k}<\infty`$ such that, for all $`L\ge16k`$, $`t\ge1`$ and $`u>0`$, and every initial profile independent of the noise,
+```math
+\bar h_t=\frac{1}{L^D}\sum_{x\in\Lambda_L}h_t(x),
+\qquad
+W_L(t)=\left(\frac{1}{L^D}\sum_{x\in\Lambda_L}(h_t(x)-\bar h_t)^2\right)^{1/2}.
+```
+
+Let $`c\in(0,1]`$ be the absolute constant in the density bound of Theorem 3.1, and set $`a_D=c/(D+1)^2`$.
+
+**Theorem 2.1.** For each $`D\ge1`$ and integer $`k\ge2`$ there is $`C_{D,k}<\infty`$ such that, for all $`L\ge16k`$, $`t\ge1`$ and width thresholds $`u>0`$, and every initial profile independent of the noise,
 
 ```math
 \mathbb{P}(W_L(t)\le u)\le\bigl(C_{D,k}\,\lVert f\rVert_\infty\,u\,\min(t,L)^{-a_D}\bigr)^{k-1}.
 ```
 
-**Corollary 2.7.** Let $`w(t)^2=\lim_{L\to\infty}\mathbb{E}[W_L(t)^2]`$ for the flat initial profile $`h_0=0`$, and let $`W_{\textup{sat}}(L)^2`$ be the mean of the squared width under the stationary law. For every $`D\ge1`$,
+**Corollary 2.7.** From the flat initial profile $`h_0=0`$, let $`w(t)`$ be the nonnegative square root of $`\lim_{L\to\infty}\mathbb{E}[W_L(t)^2]`$, the large-torus limit at fixed time. At fixed $`L`$, let $`W_{\textup{sat}}(L)`$ be the root mean square width under the stationary law of the height profile modulo additive constants. For every $`D\ge1`$,
 
 ```math
 \liminf_{t\to\infty}\frac{\log w(t)}{\log t}\ge a_D>0
@@ -63,6 +71,8 @@ These lower bounds hold in every finite dimension for the two step sets above. W
 **Corollary 2.9.** Under the universality assumption in the paper, which includes a model of the form above in the strong-coupling KPZ class in each dimension, the same bounds hold for the class's growth and roughness exponents.
 
 ## Lean
+
+[MainTheorems.lean](VarianceBound/MainTheorems.lean) collects the main statements from both manuscripts with the model definitions they use and links each statement to its checked proof.
 
 | Manuscript | Result | Lean |
 | :--- | :--- | :--- |
