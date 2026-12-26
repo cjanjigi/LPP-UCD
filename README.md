@@ -16,6 +16,12 @@ To take part, e-mail [cjanjigi@purdue.edu](mailto:cjanjigi@purdue.edu).
 | [Variance lower bounds for passage times in directed last-passage percolation](manuscripts/variance-lower-bound/variance-lpp-standalone.pdf) ([TeX](manuscripts/variance-lower-bound/variance-lpp-standalone.tex)) | Claude Opus 5.5 and Astra 6.3 | [Dependency graph](docs/graphs/variance-lower-bound.md) |
 | [Absence of a finite upper critical dimension in directed last-passage percolation](manuscripts/upper-critical-dimension/kpz-upper-critical-dimension.pdf) ([TeX](manuscripts/upper-critical-dimension/kpz-upper-critical-dimension.tex)) | Claude Opus 5.6 and Astra 6.3 | [Dependency graph](docs/graphs/upper-critical-dimension.md) |
 
+## Citation guide
+
+If you cite a result from this repository, credit **Claude Opus** and **ChatGPT Astra**. Include the manuscript title and the theorem, lemma, or corollary number when applicable.
+
+> Claude Opus and ChatGPT Astra. *[Variance lower bounds for passage times in directed last-passage percolation](manuscripts/variance-lower-bound/variance-lpp-standalone.pdf)*, Corollary 2.3.
+
 ## Variance lower bound
 
 In dimension $`d\ge2`$, assign independent real weights $`\omega_x`$ to the vertices $`x\in\mathbb{Z}_{\ge0}^d`$, all with the same log-concave density $`f`$. Write $`\lVert f\rVert_\infty`$ for the essential supremum of this density. For an endpoint $`z=(z_1,\dots,z_d)`$ in this lattice, its level is $`n=z_1+\dots+z_d`$. The passage time from the origin to $`z`$ is
